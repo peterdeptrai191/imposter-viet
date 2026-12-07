@@ -1,0 +1,162 @@
+[
+  {
+    "id": "toys-plus-001",
+    "a": "Trốn tìm",
+    "b": "Bịt mắt bắt dê",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-002",
+    "a": "Ô ăn quan",
+    "b": "Nhảy lò cò",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-003",
+    "a": "Rồng rắn lên mây",
+    "b": "Mèo đuổi chuột",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-004",
+    "a": "Bắn bi",
+    "b": "Đánh khăng",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-005",
+    "a": "Thả diều",
+    "b": "Chơi chong chóng",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-006",
+    "a": "Búp bê",
+    "b": "Gấu bông",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-007",
+    "a": "Lego",
+    "b": "Rubik",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-008",
+    "a": "Bong bóng",
+    "b": "Bóng bay",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-009",
+    "a": "Súng nước",
+    "b": "Súng nhựa",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-010",
+    "a": "Cầu trượt",
+    "b": "Xích đu",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-011",
+    "a": "Bập bênh",
+    "b": "Đu quay",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-012",
+    "a": "Đất nặn",
+    "b": "Cát động lực",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-013",
+    "a": "Con quay",
+    "b": "Yo-yo",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-014",
+    "a": "Chơi đồ hàng",
+    "b": "Chơi cô giáo",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-015",
+    "a": "Máy chơi game cầm tay",
+    "b": "Điện tử bốn nút",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "toys-plus-016",
+    "a": "Oẳn tù tì",
+    "b": "Tung đồng xu",
+    "topic": "Trò chơi tuổi thơ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

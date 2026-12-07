@@ -1,0 +1,202 @@
+[
+  {
+    "id": "festivals-plus-001",
+    "a": "Valentine",
+    "b": "Ngày 8/3",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-002",
+    "a": "Ngày 20/10",
+    "b": "Ngày 20/11",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-003",
+    "a": "Halloween",
+    "b": "Ngày Cá tháng Tư",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-004",
+    "a": "Giáng sinh",
+    "b": "Tết Dương lịch",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-005",
+    "a": "Ông già Noel",
+    "b": "Ông Táo",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-006",
+    "a": "Thổi nến",
+    "b": "Cắt bánh",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-007",
+    "a": "Đi ăn cỗ",
+    "b": "Đi ăn cưới",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-008",
+    "a": "Phong bì mừng cưới",
+    "b": "Lì xì",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-009",
+    "a": "Pháo hoa",
+    "b": "Đèn lồng",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-010",
+    "a": "Đi chùa đầu năm",
+    "b": "Đi lễ nhà thờ",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-011",
+    "a": "Rước đèn",
+    "b": "Phá cỗ",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-012",
+    "a": "Ngày của Mẹ",
+    "b": "Ngày của Cha",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-013",
+    "a": "Tiệc tất niên",
+    "b": "Tiệc sinh nhật",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-014",
+    "a": "Áo dài cưới",
+    "b": "Váy cưới",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-015",
+    "a": "Tiệc buffet",
+    "b": "Tiệc nướng",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-016",
+    "a": "Tiệc bể bơi",
+    "b": "Tiệc sân vườn",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-017",
+    "a": "Đầy tháng",
+    "b": "Thôi nôi",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-018",
+    "a": "Cô dâu",
+    "b": "Phù dâu",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-019",
+    "a": "Chú rể",
+    "b": "Phù rể",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "festivals-plus-020",
+    "a": "Bánh kem sinh nhật",
+    "b": "Bánh trung thu",
+    "topic": "Lễ hội và văn hóa",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

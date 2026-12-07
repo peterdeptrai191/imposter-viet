@@ -1,0 +1,172 @@
+[
+  {
+    "id": "jobs-plus-001",
+    "a": "Shipper",
+    "b": "Tài xế công nghệ",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-002",
+    "a": "Youtuber",
+    "b": "Tiktoker",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-003",
+    "a": "Streamer",
+    "b": "Game thủ",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-004",
+    "a": "Người mẫu",
+    "b": "Hoa hậu",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-005",
+    "a": "Giáo viên",
+    "b": "Gia sư",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-006",
+    "a": "Nhân viên văn phòng",
+    "b": "Công nhân",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-007",
+    "a": "Thư ký",
+    "b": "Trợ lý",
+    "topic": "Nghề nghiệp",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-008",
+    "a": "Giám đốc",
+    "b": "Trưởng phòng",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-009",
+    "a": "Bán hàng online",
+    "b": "Livestream bán hàng",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-010",
+    "a": "Thợ sửa xe",
+    "b": "Thợ sửa điện thoại",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-011",
+    "a": "MC",
+    "b": "Phát thanh viên",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-012",
+    "a": "Lao công",
+    "b": "Bảo vệ",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-013",
+    "a": "Huấn luyện viên gym",
+    "b": "Huấn luyện viên yoga",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-014",
+    "a": "Phi hành gia",
+    "b": "Phi công",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-015",
+    "a": "Nhà khoa học",
+    "b": "Nhà phát minh",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-016",
+    "a": "Thợ làm nail",
+    "b": "Thợ cắt tóc",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "jobs-plus-017",
+    "a": "Người giúp việc",
+    "b": "Bảo mẫu",
+    "topic": "Nghề nghiệp",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

@@ -1,0 +1,232 @@
+[
+  {
+    "id": "plants-plus-001",
+    "a": "Hoa hồng",
+    "b": "Hoa ly",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-002",
+    "a": "Hoa cúc",
+    "b": "Hoa hướng dương",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-003",
+    "a": "Hoa sen",
+    "b": "Hoa súng",
+    "topic": "Hoa và cây",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-004",
+    "a": "Hoa lan",
+    "b": "Hoa tulip",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-005",
+    "a": "Hoa giấy",
+    "b": "Hoa mười giờ",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-006",
+    "a": "Hoa sữa",
+    "b": "Hoa ngọc lan",
+    "topic": "Hoa và cây",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-007",
+    "a": "Hoa phượng",
+    "b": "Hoa bằng lăng",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-008",
+    "a": "Hoa cẩm tú cầu",
+    "b": "Hoa oải hương",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-009",
+    "a": "Hoa nhài",
+    "b": "Hoa bưởi",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-010",
+    "a": "Cây xương rồng",
+    "b": "Cây sen đá",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-011",
+    "a": "Cây lưỡi hổ",
+    "b": "Cây kim tiền",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-012",
+    "a": "Cây tre",
+    "b": "Cây trúc",
+    "topic": "Hoa và cây",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-013",
+    "a": "Cây dừa",
+    "b": "Cây cau",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-014",
+    "a": "Cây bàng",
+    "b": "Cây xà cừ",
+    "topic": "Hoa và cây",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-015",
+    "a": "Cây thông",
+    "b": "Cây liễu",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-016",
+    "a": "Cây đa",
+    "b": "Cây si",
+    "topic": "Hoa và cây",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-017",
+    "a": "Cây chuối",
+    "b": "Cây đu đủ",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-018",
+    "a": "Cây lúa",
+    "b": "Cây ngô",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-019",
+    "a": "Lá phong",
+    "b": "Lá bàng",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-020",
+    "a": "Hạt giống",
+    "b": "Cây con",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-021",
+    "a": "Chậu cây",
+    "b": "Bình hoa",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-022",
+    "a": "Bó hoa",
+    "b": "Lẵng hoa",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "plants-plus-023",
+    "a": "Hoa tươi",
+    "b": "Hoa giả",
+    "topic": "Hoa và cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

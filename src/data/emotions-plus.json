@@ -1,0 +1,142 @@
+[
+  {
+    "id": "emotions-plus-001",
+    "a": "Ngại",
+    "b": "Xấu hổ",
+    "topic": "Cảm xúc",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "emotions-plus-002",
+    "a": "Lo lắng",
+    "b": "Sợ hãi",
+    "topic": "Cảm xúc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "emotions-plus-003",
+    "a": "Vui vẻ",
+    "b": "Hạnh phúc",
+    "topic": "Cảm xúc",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "emotions-plus-004",
+    "a": "Buồn",
+    "b": "Chán",
+    "topic": "Cảm xúc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "emotions-plus-005",
+    "a": "Ghen",
+    "b": "Tức",
+    "topic": "Cảm xúc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "emotions-plus-006",
+    "a": "Hồi hộp",
+    "b": "Phấn khích",
+    "topic": "Cảm xúc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "emotions-plus-007",
+    "a": "Mệt",
+    "b": "Buồn ngủ",
+    "topic": "Cảm xúc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "emotions-plus-008",
+    "a": "Đói",
+    "b": "Khát",
+    "topic": "Cảm xúc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "emotions-plus-009",
+    "a": "Nhớ",
+    "b": "Thương",
+    "topic": "Cảm xúc",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "emotions-plus-010",
+    "a": "Cô đơn",
+    "b": "Tủi thân",
+    "topic": "Cảm xúc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "emotions-plus-011",
+    "a": "Bất ngờ",
+    "b": "Sốc",
+    "topic": "Cảm xúc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "emotions-plus-012",
+    "a": "Tự hào",
+    "b": "Tự tin",
+    "topic": "Cảm xúc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "emotions-plus-013",
+    "a": "Lười",
+    "b": "Chậm chạp",
+    "topic": "Cảm xúc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "emotions-plus-014",
+    "a": "Giận dỗi",
+    "b": "Cáu gắt",
+    "topic": "Cảm xúc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

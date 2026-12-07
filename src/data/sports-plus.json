@@ -1,0 +1,192 @@
+[
+  {
+    "id": "sports-plus-001",
+    "a": "Chạy bộ",
+    "b": "Đi bộ",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-002",
+    "a": "Đạp xe",
+    "b": "Xe đạp tập",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-003",
+    "a": "Yoga",
+    "b": "Pilates",
+    "topic": "Thể thao",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-004",
+    "a": "Hít đất",
+    "b": "Gập bụng",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-005",
+    "a": "Hít xà",
+    "b": "Nhảy dây",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-006",
+    "a": "Bóng đá",
+    "b": "Futsal",
+    "topic": "Thể thao",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-007",
+    "a": "Kéo co",
+    "b": "Nhảy bao bố",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-008",
+    "a": "Thủ môn",
+    "b": "Hậu vệ",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-009",
+    "a": "Trọng tài",
+    "b": "Huấn luyện viên",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-010",
+    "a": "Penalty",
+    "b": "Đá phạt",
+    "topic": "Thể thao",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-011",
+    "a": "Thẻ vàng",
+    "b": "Thẻ đỏ",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-012",
+    "a": "World Cup",
+    "b": "Euro",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-013",
+    "a": "Huy chương vàng",
+    "b": "Cúp vô địch",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-014",
+    "a": "Bóng chuyền hơi",
+    "b": "Bóng chuyền",
+    "topic": "Thể thao",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-015",
+    "a": "Vovinam",
+    "b": "Kung fu",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-016",
+    "a": "Bơi ếch",
+    "b": "Bơi sải",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-017",
+    "a": "Câu cá",
+    "b": "Lặn biển",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-018",
+    "a": "Pickleball",
+    "b": "Cầu lông",
+    "topic": "Thể thao",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "sports-plus-019",
+    "a": "Trượt patin",
+    "b": "Trượt ván",
+    "topic": "Thể thao",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

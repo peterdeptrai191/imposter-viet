@@ -1,0 +1,172 @@
+[
+  {
+    "id": "family-plus-001",
+    "a": "Bố",
+    "b": "Chú",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-002",
+    "a": "Mẹ",
+    "b": "Dì",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-003",
+    "a": "Ông nội",
+    "b": "Ông ngoại",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-004",
+    "a": "Bà nội",
+    "b": "Bà ngoại",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-005",
+    "a": "Anh trai",
+    "b": "Em trai",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-006",
+    "a": "Chị gái",
+    "b": "Em gái",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-007",
+    "a": "Anh họ",
+    "b": "Anh rể",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-008",
+    "a": "Con dâu",
+    "b": "Con rể",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-009",
+    "a": "Bạn trai",
+    "b": "Chồng",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-010",
+    "a": "Người yêu",
+    "b": "Crush",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-011",
+    "a": "Bạn thân",
+    "b": "Bạn cùng phòng",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-012",
+    "a": "Hàng xóm",
+    "b": "Đồng nghiệp",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-013",
+    "a": "Sếp",
+    "b": "Khách hàng",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-014",
+    "a": "Trẻ sơ sinh",
+    "b": "Trẻ mẫu giáo",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-015",
+    "a": "Anh em sinh đôi",
+    "b": "Anh em ruột",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-016",
+    "a": "Mẹ chồng",
+    "b": "Mẹ vợ",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "family-plus-017",
+    "a": "Bố nuôi",
+    "b": "Bố dượng",
+    "topic": "Gia đình và mọi người",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

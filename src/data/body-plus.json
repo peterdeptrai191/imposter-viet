@@ -1,0 +1,192 @@
+[
+  {
+    "id": "body-plus-001",
+    "a": "Tay",
+    "b": "Chân",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-002",
+    "a": "Lông mày",
+    "b": "Lông mi",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-003",
+    "a": "Mũi",
+    "b": "Miệng",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-004",
+    "a": "Môi",
+    "b": "Lưỡi",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-005",
+    "a": "Răng",
+    "b": "Lợi",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-006",
+    "a": "Tóc",
+    "b": "Râu",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-007",
+    "a": "Ngón tay",
+    "b": "Ngón chân",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-008",
+    "a": "Móng tay",
+    "b": "Móng chân",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-009",
+    "a": "Đầu gối",
+    "b": "Khuỷu tay",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-010",
+    "a": "Vai",
+    "b": "Lưng",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-011",
+    "a": "Bụng",
+    "b": "Eo",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-012",
+    "a": "Tim",
+    "b": "Phổi",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-013",
+    "a": "Gan",
+    "b": "Thận",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-014",
+    "a": "Xương",
+    "b": "Cơ",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-015",
+    "a": "Đau đầu",
+    "b": "Đau bụng",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-016",
+    "a": "Ho",
+    "b": "Hắt hơi",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-017",
+    "a": "Sốt",
+    "b": "Cảm cúm",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-018",
+    "a": "Nốt ruồi",
+    "b": "Tàn nhang",
+    "topic": "Cơ thể",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "body-plus-019",
+    "a": "Mụn",
+    "b": "Rôm sảy",
+    "topic": "Cơ thể",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

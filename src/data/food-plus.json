@@ -1,0 +1,332 @@
+[
+  {
+    "id": "food-plus-001",
+    "a": "Phở gà",
+    "b": "Miến gà",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-002",
+    "a": "Bún ốc",
+    "b": "Bún mọc",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-003",
+    "a": "Bánh cuốn",
+    "b": "Bánh ướt",
+    "topic": "Món ăn",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-004",
+    "a": "Cơm rang",
+    "b": "Mì xào",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-005",
+    "a": "Mì tôm",
+    "b": "Phở ăn liền",
+    "topic": "Món ăn",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-006",
+    "a": "Trứng rán",
+    "b": "Trứng luộc",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-007",
+    "a": "Trứng ốp la",
+    "b": "Trứng cuộn",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-008",
+    "a": "Xúc xích",
+    "b": "Lạp xưởng",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-009",
+    "a": "Giò thủ",
+    "b": "Giò bò",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-010",
+    "a": "Thịt luộc",
+    "b": "Thịt quay",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-011",
+    "a": "Gà luộc",
+    "b": "Gà nướng",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-012",
+    "a": "Cá rán",
+    "b": "Cá nướng",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-013",
+    "a": "Tôm chiên",
+    "b": "Tôm luộc",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-014",
+    "a": "Canh cua",
+    "b": "Canh cá",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-015",
+    "a": "Canh bí",
+    "b": "Canh mướp",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-016",
+    "a": "Đậu phụ rán",
+    "b": "Đậu phụ sốt cà chua",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-017",
+    "a": "Nem rán",
+    "b": "Nem chua",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-018",
+    "a": "Bánh mì trứng",
+    "b": "Bánh mì pate",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-019",
+    "a": "Xôi xéo",
+    "b": "Xôi lạc",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-020",
+    "a": "Lẩu gà",
+    "b": "Lẩu cá",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-021",
+    "a": "Bò kho",
+    "b": "Bò sốt vang",
+    "topic": "Món ăn",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-022",
+    "a": "Sườn xào chua ngọt",
+    "b": "Sườn rim",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-023",
+    "a": "Gỏi gà",
+    "b": "Gà xé phay",
+    "topic": "Món ăn",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-024",
+    "a": "Bún đậu mắm tôm",
+    "b": "Bún mắm",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-025",
+    "a": "Sandwich",
+    "b": "Bánh mì que",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-026",
+    "a": "Mì cay",
+    "b": "Tokbokki",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-027",
+    "a": "Bánh tráng trộn",
+    "b": "Bánh tráng nướng",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-028",
+    "a": "Ốc luộc",
+    "b": "Ốc xào",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-029",
+    "a": "Chân gà nướng",
+    "b": "Cánh gà chiên",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-030",
+    "a": "Cháo trắng",
+    "b": "Cháo sườn",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-031",
+    "a": "Phở cuốn",
+    "b": "Gỏi cuốn",
+    "topic": "Món ăn",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-032",
+    "a": "Bánh canh",
+    "b": "Bánh đa cua",
+    "topic": "Món ăn",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "food-plus-033",
+    "a": "Cao lầu",
+    "b": "Mì Quảng",
+    "topic": "Món ăn",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "id": "technology-plus-001",
+    "a": "Facebook",
+    "b": "Instagram",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-002",
+    "a": "TikTok",
+    "b": "YouTube",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-003",
+    "a": "Zalo",
+    "b": "Messenger",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-004",
+    "a": "Shopee",
+    "b": "Lazada",
+    "topic": "Công nghệ",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-005",
+    "a": "Grab",
+    "b": "Gojek",
+    "topic": "Công nghệ",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-006",
+    "a": "iPhone",
+    "b": "Samsung",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-007",
+    "a": "Ốp lưng",
+    "b": "Miếng dán màn hình",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-008",
+    "a": "Tai nghe có dây",
+    "b": "Tai nghe không dây",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-009",
+    "a": "Sạc nhanh",
+    "b": "Sạc không dây",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-010",
+    "a": "Chụp màn hình",
+    "b": "Quay màn hình",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-011",
+    "a": "Thả tim",
+    "b": "Bình luận",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-012",
+    "a": "Story",
+    "b": "Bài đăng",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-013",
+    "a": "Avatar",
+    "b": "Ảnh bìa",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-014",
+    "a": "Emoji",
+    "b": "Sticker",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-015",
+    "a": "Hashtag",
+    "b": "Từ khóa",
+    "topic": "Công nghệ",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-016",
+    "a": "Nhóm chat",
+    "b": "Fanpage",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-017",
+    "a": "Bluetooth",
+    "b": "Wifi",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-018",
+    "a": "Máy ảnh",
+    "b": "Máy quay",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-019",
+    "a": "Máy chơi game",
+    "b": "Máy tính",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-020",
+    "a": "Đăng nhập",
+    "b": "Đăng ký",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-021",
+    "a": "Quên mật khẩu",
+    "b": "Bị khóa tài khoản",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-022",
+    "a": "Tin nhắn thoại",
+    "b": "Tin nhắn chữ",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-023",
+    "a": "Chặn",
+    "b": "Hủy kết bạn",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-024",
+    "a": "Gậy tự sướng",
+    "b": "Chân máy",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-025",
+    "a": "Hình nền",
+    "b": "Màn hình khóa",
+    "topic": "Công nghệ",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "technology-plus-026",
+    "a": "Google",
+    "b": "ChatGPT",
+    "topic": "Công nghệ",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

@@ -1,0 +1,232 @@
+[
+  {
+    "id": "places-plus-001",
+    "a": "Trường mầm non",
+    "b": "Trường tiểu học",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-002",
+    "a": "Quán net",
+    "b": "Quán karaoke",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-003",
+    "a": "Quán trà sữa",
+    "b": "Quán cà phê",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-004",
+    "a": "Quán nhậu",
+    "b": "Quán bia",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-005",
+    "a": "Tiệm cắt tóc",
+    "b": "Tiệm nail",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-006",
+    "a": "Tiệm vàng",
+    "b": "Tiệm cầm đồ",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-007",
+    "a": "Hiệu thuốc",
+    "b": "Phòng khám",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-008",
+    "a": "Phòng gym",
+    "b": "Sân bóng",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-009",
+    "a": "Sân cầu lông",
+    "b": "Sân tennis",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-010",
+    "a": "Thư viện",
+    "b": "Nhà sách",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-011",
+    "a": "Văn phòng",
+    "b": "Nhà máy",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-012",
+    "a": "Nhà vệ sinh",
+    "b": "Phòng tắm",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-013",
+    "a": "Phòng ngủ",
+    "b": "Phòng khách",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-014",
+    "a": "Nhà bếp",
+    "b": "Phòng ăn",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-015",
+    "a": "Ban công",
+    "b": "Sân thượng",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-016",
+    "a": "Cầu thang",
+    "b": "Thang cuốn",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-017",
+    "a": "Hầm gửi xe",
+    "b": "Bãi đỗ xe",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-018",
+    "a": "Bến xe buýt",
+    "b": "Ga tàu",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-019",
+    "a": "Tiệm giặt là",
+    "b": "Tiệm sửa xe",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-020",
+    "a": "Ủy ban phường",
+    "b": "Đồn công an",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-021",
+    "a": "Cửa hàng quần áo",
+    "b": "Cửa hàng giày",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-022",
+    "a": "Cửa hàng điện thoại",
+    "b": "Cửa hàng điện máy",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "places-plus-023",
+    "a": "Tiệm bánh",
+    "b": "Tiệm kem",
+    "topic": "Địa điểm",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "clothing-plus-001",
+    "a": "Áo phông",
+    "b": "Áo ba lỗ",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-002",
+    "a": "Áo hoodie",
+    "b": "Áo khoác jean",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-003",
+    "a": "Áo polo",
+    "b": "Áo sơ mi",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-004",
+    "a": "Quần short",
+    "b": "Quần thể thao",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-005",
+    "a": "Quần legging",
+    "b": "Quần tất",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-006",
+    "a": "Váy ngắn",
+    "b": "Váy dài",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-007",
+    "a": "Chân váy",
+    "b": "Quần váy",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-008",
+    "a": "Đầm ôm",
+    "b": "Đầm suông",
+    "topic": "Trang phục",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-009",
+    "a": "Pijama",
+    "b": "Bộ đồ mặc nhà",
+    "topic": "Trang phục",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-010",
+    "a": "Mũ bảo hiểm",
+    "b": "Mũ cối",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-011",
+    "a": "Nón lá",
+    "b": "Mũ rơm",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-012",
+    "a": "Kính râm",
+    "b": "Kính cận",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-013",
+    "a": "Đồng hồ đeo tay",
+    "b": "Vòng tay",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-014",
+    "a": "Dây chuyền",
+    "b": "Lắc tay",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-015",
+    "a": "Kẹp tóc",
+    "b": "Dây buộc tóc",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-016",
+    "a": "Băng đô",
+    "b": "Bờm tóc",
+    "topic": "Trang phục",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-017",
+    "a": "Ví",
+    "b": "Túi đeo hông",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-018",
+    "a": "Giày lười",
+    "b": "Giày vải",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-019",
+    "a": "Dép lê",
+    "b": "Dép tổ ong",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-020",
+    "a": "Sandal",
+    "b": "Dép lê",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-021",
+    "a": "Tất",
+    "b": "Găng tay",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-022",
+    "a": "Khẩu trang",
+    "b": "Khăn che mặt",
+    "topic": "Trang phục",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-023",
+    "a": "Ô",
+    "b": "Áo mưa",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-024",
+    "a": "Áo vest",
+    "b": "Áo blazer",
+    "topic": "Trang phục",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-025",
+    "a": "Áo cardigan",
+    "b": "Áo len",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-026",
+    "a": "Bikini",
+    "b": "Đồ bơi",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-027",
+    "a": "Áo đồng phục",
+    "b": "Áo lớp",
+    "topic": "Trang phục",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "clothing-plus-028",
+    "a": "Giày đế xuồng",
+    "b": "Giày cao gót",
+    "topic": "Trang phục",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

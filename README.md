@@ -42,7 +42,7 @@ Một hoặc nhiều imposter cùng nhận từ B; dân thường nhận từ A.
 
 ## Kho từ và cách thêm
 
-Kho có **1.289 từ/cụm từ riêng biệt, 648 cặp không đảo chiều trùng, 18 chủ đề**, 36 cặp mỗi chủ đề. Báo cáo thực tế ở `reports/data-audit.json`; lệnh `npm run check` cập nhật báo cáo. Kho tách theo chủ đề trong `src/data/*.json`. Bộ lọc dùng độ khó Dễ/Vừa/Khó/Trộn và một/nhiều/tất cả chủ đề.
+Kho có **2.282 từ/cụm từ riêng biệt, 1.183 cặp không đảo chiều trùng, 25 chủ đề**. Các tệp `*-plus.json` là bộ cặp từ thông dụng, dễ nhầm bổ sung tháng 12/2026. Báo cáo thực tế ở `reports/data-audit.json`; lệnh `npm run check` cập nhật báo cáo. Kho tách theo chủ đề trong `src/data/*.json`. Bộ lọc dùng độ khó Dễ/Vừa/Khó/Trộn và một/nhiều/tất cả chủ đề.
 
 Trong app, mở **Kho từ → Thêm cặp từ**, hoặc sao chép cặp có sẵn thành bản tự tạo. Chỉ cặp tự tạo được sửa/xóa. Nhập JSON có bước xem trước, bỏ qua cặp trùng/đảo chiều và cấp ID mới khi trùng ID, không ghi đè âm thầm. Xuất chỉ chứa bộ tự tạo. Cách gọi tương đương chỉ dùng để so đáp án đoán cuối, vẫn giữ dấu tiếng Việt, không phân biệt hoa/thường hoặc khoảng trắng thừa.
 

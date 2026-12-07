@@ -1,0 +1,322 @@
+[
+  {
+    "id": "daily-plus-001",
+    "a": "Ngáp",
+    "b": "Vươn vai",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-002",
+    "a": "Rửa tay",
+    "b": "Rửa chân",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-003",
+    "a": "Cắt móng tay",
+    "b": "Sơn móng tay",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-004",
+    "a": "Cắt tóc",
+    "b": "Nhuộm tóc",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-005",
+    "a": "Gội đầu",
+    "b": "Sấy tóc",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-006",
+    "a": "Trang điểm",
+    "b": "Tẩy trang",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-007",
+    "a": "Đắp mặt nạ",
+    "b": "Bôi kem chống nắng",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-008",
+    "a": "Ăn trưa",
+    "b": "Ăn tối",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-009",
+    "a": "Uống thuốc",
+    "b": "Uống vitamin",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-010",
+    "a": "Đi làm",
+    "b": "Đi học",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-011",
+    "a": "Đi ngủ",
+    "b": "Ngủ gật",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-012",
+    "a": "Báo thức",
+    "b": "Chuông điện thoại",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-013",
+    "a": "Lướt Facebook",
+    "b": "Lướt TikTok",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-014",
+    "a": "Xem phim",
+    "b": "Xem bóng đá",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-015",
+    "a": "Nghe nhạc",
+    "b": "Nghe podcast",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-016",
+    "a": "Gọi điện",
+    "b": "Nhắn tin",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-017",
+    "a": "Chụp ảnh",
+    "b": "Quay video",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-018",
+    "a": "Tự sướng",
+    "b": "Chụp ảnh nhóm",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-019",
+    "a": "Đi cà phê",
+    "b": "Đi trà sữa",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-020",
+    "a": "Đi nhậu",
+    "b": "Đi karaoke",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-021",
+    "a": "Đi shopping",
+    "b": "Đi dạo phố",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-022",
+    "a": "Mua online",
+    "b": "Mua tại cửa hàng",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-023",
+    "a": "Đi taxi",
+    "b": "Đi xe ôm",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-024",
+    "a": "Chờ xe buýt",
+    "b": "Chờ thang máy",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-025",
+    "a": "Tắc đường",
+    "b": "Đèn đỏ",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-026",
+    "a": "Mất điện",
+    "b": "Mất nước",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-027",
+    "a": "Mất mạng",
+    "b": "Hết pin",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-028",
+    "a": "Quên chìa khóa",
+    "b": "Quên ví",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-029",
+    "a": "Đi tiêm",
+    "b": "Đi lấy máu",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-030",
+    "a": "Hẹn hò",
+    "b": "Đi chơi nhóm",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-031",
+    "a": "Dọn phòng",
+    "b": "Dọn bếp",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "daily-plus-032",
+    "a": "Tắm cho mèo",
+    "b": "Tắm cho chó",
+    "topic": "Đời sống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

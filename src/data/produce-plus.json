@@ -1,0 +1,252 @@
+[
+  {
+    "id": "produce-plus-001",
+    "a": "Chuối",
+    "b": "Xoài",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-002",
+    "a": "Thanh long",
+    "b": "Dưa hấu",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-003",
+    "a": "Nho xanh",
+    "b": "Nho đen",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-004",
+    "a": "Bơ",
+    "b": "Hồng xiêm",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-005",
+    "a": "Quả hồng",
+    "b": "Cà chua",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-006",
+    "a": "Kiwi",
+    "b": "Ổi",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-007",
+    "a": "Dừa",
+    "b": "Thốt nốt",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-008",
+    "a": "Nhãn",
+    "b": "Vải",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-009",
+    "a": "Dứa",
+    "b": "Mít",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-010",
+    "a": "Cóc",
+    "b": "Xoài xanh",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-011",
+    "a": "Chanh leo",
+    "b": "Me",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-012",
+    "a": "Dưa chuột",
+    "b": "Dưa lê",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-013",
+    "a": "Ớt",
+    "b": "Tiêu",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-014",
+    "a": "Ớt chuông",
+    "b": "Cà chua",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-015",
+    "a": "Hành tây",
+    "b": "Tỏi tây",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-016",
+    "a": "Xà lách",
+    "b": "Bắp cải",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-017",
+    "a": "Rau mùi",
+    "b": "Rau răm",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-018",
+    "a": "Húng quế",
+    "b": "Tía tô",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-019",
+    "a": "Nấm rơm",
+    "b": "Nấm kim châm",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-020",
+    "a": "Nấm hương",
+    "b": "Mộc nhĩ",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-021",
+    "a": "Giá đỗ",
+    "b": "Rau mầm",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-022",
+    "a": "Lạc",
+    "b": "Đậu nành",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-023",
+    "a": "Su hào",
+    "b": "Củ đậu",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-024",
+    "a": "Măng tây",
+    "b": "Măng tre",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "produce-plus-025",
+    "a": "Táo xanh",
+    "b": "Táo đỏ",
+    "topic": "Rau củ và trái cây",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

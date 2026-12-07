@@ -1,0 +1,212 @@
+[
+  {
+    "id": "nature-plus-001",
+    "a": "Cây",
+    "b": "Cỏ",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-002",
+    "a": "Mây đen",
+    "b": "Mây trắng",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-003",
+    "a": "Nắng",
+    "b": "Gió",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-004",
+    "a": "Mưa phùn",
+    "b": "Mưa rào",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-005",
+    "a": "Đá",
+    "b": "Sỏi",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-006",
+    "a": "Cát",
+    "b": "Bùn",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-007",
+    "a": "Lửa",
+    "b": "Khói",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-008",
+    "a": "Trăng tròn",
+    "b": "Trăng khuyết",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-009",
+    "a": "Sao băng",
+    "b": "Sao chổi",
+    "topic": "Thiên nhiên",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-010",
+    "a": "Ao",
+    "b": "Giếng",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-011",
+    "a": "Biển",
+    "b": "Hồ",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-012",
+    "a": "Rừng",
+    "b": "Vườn",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-013",
+    "a": "Đồng lúa",
+    "b": "Đồng cỏ",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-014",
+    "a": "Ruộng bậc thang",
+    "b": "Đồi chè",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-015",
+    "a": "Núi tuyết",
+    "b": "Núi đá",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-016",
+    "a": "Gió to",
+    "b": "Bão",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-017",
+    "a": "Giọt sương",
+    "b": "Giọt mưa",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-018",
+    "a": "Mùa xuân",
+    "b": "Mùa thu",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-019",
+    "a": "Mùa hè",
+    "b": "Mùa đông",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-020",
+    "a": "Ban ngày",
+    "b": "Ban đêm",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "nature-plus-021",
+    "a": "Buổi sáng",
+    "b": "Buổi chiều",
+    "topic": "Thiên nhiên",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

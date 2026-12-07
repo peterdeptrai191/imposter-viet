@@ -1,0 +1,302 @@
+[
+  {
+    "id": "snacks-plus-001",
+    "a": "Bim bim",
+    "b": "Bỏng ngô",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-002",
+    "a": "Khoai tây chiên",
+    "b": "Khoai lang chiên",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-003",
+    "a": "Kẹo mút",
+    "b": "Kẹo dẻo",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-004",
+    "a": "Kẹo cao su",
+    "b": "Kẹo bạc hà",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-005",
+    "a": "Sô cô la",
+    "b": "Kẹo sữa",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-006",
+    "a": "Bánh quy",
+    "b": "Bánh xốp",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-007",
+    "a": "Bánh gạo",
+    "b": "Bỏng gạo",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-008",
+    "a": "Hướng dương",
+    "b": "Hạt dưa",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-009",
+    "a": "Lạc rang",
+    "b": "Hạt điều",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-010",
+    "a": "Ô mai",
+    "b": "Mứt",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-011",
+    "a": "Kem ốc quế",
+    "b": "Kem que",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-012",
+    "a": "Kem tươi",
+    "b": "Kem dừa",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-013",
+    "a": "Sữa chua",
+    "b": "Váng sữa",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-014",
+    "a": "Chè thái",
+    "b": "Chè bưởi",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-015",
+    "a": "Tào phớ",
+    "b": "Thạch rau câu",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-016",
+    "a": "Trân châu",
+    "b": "Thạch dừa",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-017",
+    "a": "Xúc xích chiên",
+    "b": "Cá viên chiên",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-018",
+    "a": "Bánh bông lan",
+    "b": "Bánh kem",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-019",
+    "a": "Bánh donut",
+    "b": "Bánh sừng bò",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-020",
+    "a": "Bánh tart trứng",
+    "b": "Bánh bông lan trứng muối",
+    "topic": "Ăn vặt",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-021",
+    "a": "Kẹo lạc",
+    "b": "Kẹo vừng",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-022",
+    "a": "Bánh đậu xanh",
+    "b": "Bánh cốm",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-023",
+    "a": "Ngô nướng",
+    "b": "Khoai nướng",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-024",
+    "a": "Ngô luộc",
+    "b": "Sắn luộc",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-025",
+    "a": "Kẹo bông",
+    "b": "Kẹo kéo",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-026",
+    "a": "Mực khô",
+    "b": "Cá khô",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-027",
+    "a": "Khô bò",
+    "b": "Khô gà",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-028",
+    "a": "Mít sấy",
+    "b": "Chuối sấy",
+    "topic": "Ăn vặt",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-029",
+    "a": "Pudding",
+    "b": "Bánh flan",
+    "topic": "Ăn vặt",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "snacks-plus-030",
+    "a": "Bánh tráng cuộn",
+    "b": "Bánh tráng me",
+    "topic": "Ăn vặt",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

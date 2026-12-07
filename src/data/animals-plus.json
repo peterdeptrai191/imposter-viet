@@ -1,0 +1,302 @@
+[
+  {
+    "id": "animals-plus-001",
+    "a": "Mèo",
+    "b": "Thỏ",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-002",
+    "a": "Lợn",
+    "b": "Dê",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-003",
+    "a": "Gà trống",
+    "b": "Gà mái",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-004",
+    "a": "Vịt",
+    "b": "Ngan",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-005",
+    "a": "Chim én",
+    "b": "Chim sẻ",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-006",
+    "a": "Hamster",
+    "b": "Sóc",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-007",
+    "a": "Ong",
+    "b": "Ruồi",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-008",
+    "a": "Muỗi",
+    "b": "Bọ",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-009",
+    "a": "Gián",
+    "b": "Nhện",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-010",
+    "a": "Ốc sên",
+    "b": "Sâu",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-011",
+    "a": "Cua",
+    "b": "Tôm",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-012",
+    "a": "Mực",
+    "b": "Bạch tuộc",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-013",
+    "a": "Sứa",
+    "b": "Sao biển",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-014",
+    "a": "Cá mập",
+    "b": "Cá voi",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-015",
+    "a": "Rắn",
+    "b": "Lươn",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-016",
+    "a": "Thằn lằn",
+    "b": "Tắc kè",
+    "topic": "Động vật",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-017",
+    "a": "Cá trê",
+    "b": "Cá basa",
+    "topic": "Động vật",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-018",
+    "a": "Gấu Bắc Cực",
+    "b": "Chim cánh cụt",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-019",
+    "a": "Hổ",
+    "b": "Báo",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-020",
+    "a": "Ngựa",
+    "b": "Ngựa vằn",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-021",
+    "a": "Voi",
+    "b": "Hà mã",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-022",
+    "a": "Lạc đà",
+    "b": "Lừa",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-023",
+    "a": "Chuồn chuồn",
+    "b": "Bướm",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-024",
+    "a": "Đom đóm",
+    "b": "Bọ rùa",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-025",
+    "a": "Ve sầu",
+    "b": "Dế",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-026",
+    "a": "Cá hề",
+    "b": "Cá vàng",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-027",
+    "a": "Công",
+    "b": "Gà tây",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-028",
+    "a": "Quạ",
+    "b": "Bồ câu",
+    "topic": "Động vật",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-029",
+    "a": "Bò sữa",
+    "b": "Bò tót",
+    "topic": "Động vật",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "animals-plus-030",
+    "a": "Chó Corgi",
+    "b": "Chó Shiba",
+    "topic": "Động vật",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

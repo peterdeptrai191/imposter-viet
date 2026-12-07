@@ -1,0 +1,202 @@
+[
+  {
+    "id": "travel-plus-001",
+    "a": "Đà Lạt",
+    "b": "Sa Pa",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-002",
+    "a": "Đà Nẵng",
+    "b": "Nha Trang",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-003",
+    "a": "Phú Quốc",
+    "b": "Cát Bà",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-004",
+    "a": "Vịnh Hạ Long",
+    "b": "Tràng An",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-005",
+    "a": "Hà Nội",
+    "b": "Huế",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-006",
+    "a": "Hội An",
+    "b": "Đường Lâm",
+    "topic": "Du lịch",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-007",
+    "a": "Hàn Quốc",
+    "b": "Nhật Bản",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-008",
+    "a": "Thái Lan",
+    "b": "Malaysia",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-009",
+    "a": "Pháp",
+    "b": "Ý",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-010",
+    "a": "Mỹ",
+    "b": "Canada",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-011",
+    "a": "Úc",
+    "b": "New Zealand",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-012",
+    "a": "Paris",
+    "b": "London",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-013",
+    "a": "Tháp Eiffel",
+    "b": "Tượng Nữ thần Tự do",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-014",
+    "a": "Kim tự tháp",
+    "b": "Vạn Lý Trường Thành",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-015",
+    "a": "Airbnb",
+    "b": "Homestay",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-016",
+    "a": "Tắm biển",
+    "b": "Tắm suối nước nóng",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-017",
+    "a": "Đi phượt",
+    "b": "Đi tour",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-018",
+    "a": "Hồ Gươm",
+    "b": "Hồ Tây",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-019",
+    "a": "Chợ Bến Thành",
+    "b": "Chợ Đồng Xuân",
+    "topic": "Du lịch",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "travel-plus-020",
+    "a": "Cầu Vàng",
+    "b": "Cầu Rồng",
+    "topic": "Du lịch",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

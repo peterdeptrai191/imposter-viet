@@ -1,0 +1,252 @@
+[
+  {
+    "id": "entertainment-plus-001",
+    "a": "Phim Hàn",
+    "b": "Phim Trung",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-002",
+    "a": "Phim Việt",
+    "b": "Phim Thái",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-003",
+    "a": "Phim ma",
+    "b": "Phim zombie",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-004",
+    "a": "Phim tình cảm",
+    "b": "Phim gia đình",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-005",
+    "a": "Anime",
+    "b": "Phim hoạt hình 3D",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-006",
+    "a": "Netflix",
+    "b": "YouTube",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-007",
+    "a": "Karaoke",
+    "b": "Bar",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-008",
+    "a": "Đi xem phim",
+    "b": "Xem phim ở nhà",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-009",
+    "a": "Livestream",
+    "b": "Video ngắn",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-010",
+    "a": "Gameshow",
+    "b": "Talkshow",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-011",
+    "a": "Ca sĩ",
+    "b": "Rapper",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-012",
+    "a": "Fan",
+    "b": "Anti-fan",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-013",
+    "a": "Concert",
+    "b": "Lễ hội âm nhạc",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-014",
+    "a": "Truyện cổ tích",
+    "b": "Truyện ngụ ngôn",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-015",
+    "a": "Manga",
+    "b": "Webtoon",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-016",
+    "a": "Ma sói",
+    "b": "Uno",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-017",
+    "a": "Bài tiến lên",
+    "b": "Bài phỏm",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-018",
+    "a": "Cờ caro",
+    "b": "Cờ tỷ phú",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-019",
+    "a": "Game bắn súng",
+    "b": "Game đua xe",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-020",
+    "a": "Phim siêu anh hùng",
+    "b": "Phim võ thuật",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-021",
+    "a": "Phim hành động",
+    "b": "Phim chiến tranh",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-022",
+    "a": "Vlogger",
+    "b": "Reviewer",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-023",
+    "a": "Podcast",
+    "b": "Radio",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-024",
+    "a": "Chương trình thời sự",
+    "b": "Dự báo thời tiết",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "entertainment-plus-025",
+    "a": "MV",
+    "b": "Quảng cáo",
+    "topic": "Phim ảnh và giải trí",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

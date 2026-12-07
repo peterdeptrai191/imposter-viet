@@ -1,0 +1,222 @@
+[
+  {
+    "id": "school-plus-001",
+    "a": "Bút bi",
+    "b": "Bút máy",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-002",
+    "a": "Bút màu",
+    "b": "Bút sáp",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-003",
+    "a": "Giấy note",
+    "b": "Giấy nháp",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-004",
+    "a": "Kéo",
+    "b": "Dao rọc giấy",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-005",
+    "a": "Hồ dán",
+    "b": "Băng dính",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-006",
+    "a": "Ghim bấm",
+    "b": "Kẹp giấy",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-007",
+    "a": "Máy tính cầm tay",
+    "b": "Thước đo độ",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-008",
+    "a": "Giáo viên chủ nhiệm",
+    "b": "Giáo viên bộ môn",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-009",
+    "a": "Bạn cùng bàn",
+    "b": "Bạn thân",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-010",
+    "a": "Đi học muộn",
+    "b": "Trốn học",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-011",
+    "a": "Thi giữa kỳ",
+    "b": "Thi cuối kỳ",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-012",
+    "a": "Học thêm",
+    "b": "Học online",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-013",
+    "a": "Trung tâm tiếng Anh",
+    "b": "Trung tâm luyện thi",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-014",
+    "a": "Chép bài",
+    "b": "Quay cóp",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-015",
+    "a": "Đọc chính tả",
+    "b": "Viết văn",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-016",
+    "a": "Bảng cửu chương",
+    "b": "Bảng chữ cái",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-017",
+    "a": "Đại học",
+    "b": "Cao đẳng",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-018",
+    "a": "Sinh viên",
+    "b": "Học sinh",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-019",
+    "a": "Ký túc xá",
+    "b": "Phòng trọ",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-020",
+    "a": "Thẻ sinh viên",
+    "b": "Thẻ thư viện",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-021",
+    "a": "Họp phụ huynh",
+    "b": "Họp lớp",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "school-plus-022",
+    "a": "Cắm trại",
+    "b": "Dã ngoại",
+    "topic": "Trường học",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

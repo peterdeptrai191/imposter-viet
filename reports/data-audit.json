@@ -1,49 +1,67 @@
 {
-  "uniqueWords": 1289,
-  "validPairs": 648,
-  "topics": 18,
+  "uniqueWords": 2282,
+  "validPairs": 1183,
+  "topics": 25,
   "byTopic": {
     "Động vật": {
-      "easy": 25,
-      "medium": 9,
+      "easy": 51,
+      "medium": 13,
       "hard": 2,
-      "total": 36
+      "total": 66
+    },
+    "Cơ thể": {
+      "easy": 18,
+      "medium": 1,
+      "hard": 0,
+      "total": 19
     },
     "Trang phục": {
-      "easy": 24,
-      "medium": 9,
+      "easy": 46,
+      "medium": 15,
       "hard": 3,
-      "total": 36
+      "total": 64
     },
     "Đời sống": {
-      "easy": 26,
+      "easy": 58,
       "medium": 7,
       "hard": 3,
-      "total": 36
+      "total": 68
     },
     "Đồ uống": {
-      "easy": 22,
-      "medium": 10,
+      "easy": 38,
+      "medium": 19,
       "hard": 4,
-      "total": 36
+      "total": 61
+    },
+    "Cảm xúc": {
+      "easy": 11,
+      "medium": 3,
+      "hard": 0,
+      "total": 14
     },
     "Phim ảnh và giải trí": {
-      "easy": 17,
-      "medium": 13,
+      "easy": 40,
+      "medium": 15,
       "hard": 6,
-      "total": 36
+      "total": 61
+    },
+    "Gia đình và mọi người": {
+      "easy": 16,
+      "medium": 1,
+      "hard": 0,
+      "total": 17
     },
     "Lễ hội và văn hóa": {
-      "easy": 18,
-      "medium": 13,
+      "easy": 32,
+      "medium": 19,
       "hard": 5,
-      "total": 36
+      "total": 56
     },
     "Món ăn": {
-      "easy": 27,
-      "medium": 9,
+      "easy": 54,
+      "medium": 15,
       "hard": 0,
-      "total": 36
+      "total": 69
     },
     "Đồ dùng gia đình": {
       "easy": 31,
@@ -52,64 +70,88 @@
       "total": 36
     },
     "Nghề nghiệp": {
-      "easy": 24,
-      "medium": 9,
+      "easy": 40,
+      "medium": 10,
       "hard": 3,
-      "total": 36
+      "total": 53
     },
     "Âm nhạc": {
-      "easy": 16,
-      "medium": 17,
+      "easy": 31,
+      "medium": 21,
       "hard": 3,
-      "total": 36
+      "total": 55
     },
     "Thiên nhiên": {
-      "easy": 18,
-      "medium": 15,
+      "easy": 38,
+      "medium": 16,
       "hard": 3,
-      "total": 36
+      "total": 57
     },
     "Địa điểm": {
-      "easy": 24,
+      "easy": 47,
       "medium": 9,
       "hard": 3,
-      "total": 36
+      "total": 59
+    },
+    "Hoa và cây": {
+      "easy": 18,
+      "medium": 5,
+      "hard": 0,
+      "total": 23
     },
     "Rau củ và trái cây": {
-      "easy": 27,
-      "medium": 7,
+      "easy": 47,
+      "medium": 12,
       "hard": 2,
-      "total": 36
+      "total": 61
     },
     "Trường học": {
-      "easy": 24,
+      "easy": 46,
       "medium": 10,
       "hard": 2,
-      "total": 36
+      "total": 58
+    },
+    "Màu sắc và hình dạng": {
+      "easy": 10,
+      "medium": 2,
+      "hard": 0,
+      "total": 12
+    },
+    "Ăn vặt": {
+      "easy": 27,
+      "medium": 3,
+      "hard": 0,
+      "total": 30
     },
     "Thể thao": {
-      "easy": 24,
-      "medium": 10,
+      "easy": 38,
+      "medium": 15,
       "hard": 2,
-      "total": 36
+      "total": 55
     },
     "Công nghệ": {
-      "easy": 19,
-      "medium": 11,
+      "easy": 41,
+      "medium": 15,
       "hard": 6,
-      "total": 36
+      "total": 62
+    },
+    "Trò chơi tuổi thơ": {
+      "easy": 13,
+      "medium": 3,
+      "hard": 0,
+      "total": 16
     },
     "Phương tiện": {
-      "easy": 24,
-      "medium": 9,
+      "easy": 40,
+      "medium": 12,
       "hard": 3,
-      "total": 36
+      "total": 55
     },
     "Du lịch": {
-      "easy": 21,
-      "medium": 11,
+      "easy": 39,
+      "medium": 13,
       "hard": 4,
-      "total": 36
+      "total": 56
     }
   },
   "errors": [],

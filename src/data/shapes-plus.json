@@ -1,0 +1,122 @@
+[
+  {
+    "id": "shapes-plus-001",
+    "a": "Đỏ",
+    "b": "Hồng",
+    "topic": "Màu sắc và hình dạng",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "shapes-plus-002",
+    "a": "Cam",
+    "b": "Vàng",
+    "topic": "Màu sắc và hình dạng",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "shapes-plus-003",
+    "a": "Xanh lá",
+    "b": "Xanh dương",
+    "topic": "Màu sắc và hình dạng",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "shapes-plus-004",
+    "a": "Tím",
+    "b": "Xanh than",
+    "topic": "Màu sắc và hình dạng",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "shapes-plus-005",
+    "a": "Nâu",
+    "b": "Màu be",
+    "topic": "Màu sắc và hình dạng",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "shapes-plus-006",
+    "a": "Đen",
+    "b": "Xám",
+    "topic": "Màu sắc và hình dạng",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "shapes-plus-007",
+    "a": "Trắng",
+    "b": "Màu kem",
+    "topic": "Màu sắc và hình dạng",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "shapes-plus-008",
+    "a": "Vàng kim",
+    "b": "Bạc",
+    "topic": "Màu sắc và hình dạng",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "shapes-plus-009",
+    "a": "Hình tròn",
+    "b": "Hình bầu dục",
+    "topic": "Màu sắc và hình dạng",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "shapes-plus-010",
+    "a": "Hình vuông",
+    "b": "Hình chữ nhật",
+    "topic": "Màu sắc và hình dạng",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "shapes-plus-011",
+    "a": "Hình tam giác",
+    "b": "Hình thoi",
+    "topic": "Màu sắc và hình dạng",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "shapes-plus-012",
+    "a": "Hình trái tim",
+    "b": "Hình ngôi sao",
+    "topic": "Màu sắc và hình dạng",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

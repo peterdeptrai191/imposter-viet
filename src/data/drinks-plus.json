@@ -1,0 +1,252 @@
+[
+  {
+    "id": "drinks-plus-001",
+    "a": "Trà đá",
+    "b": "Nước lọc",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-002",
+    "a": "Coca",
+    "b": "Pepsi",
+    "topic": "Đồ uống",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-003",
+    "a": "Sữa tươi",
+    "b": "Sữa đặc",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-004",
+    "a": "Sữa chua uống",
+    "b": "Sữa trái cây",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-005",
+    "a": "Cà phê đá",
+    "b": "Cà phê nóng",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-006",
+    "a": "Bạc xỉu",
+    "b": "Nâu đá",
+    "topic": "Đồ uống",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-007",
+    "a": "Trà sữa",
+    "b": "Sữa tươi trân châu đường đen",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-008",
+    "a": "Nước mía",
+    "b": "Nước sấu",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-009",
+    "a": "Sinh tố dưa hấu",
+    "b": "Nước ép dưa hấu",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-010",
+    "a": "Bia",
+    "b": "Rượu",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-011",
+    "a": "Bia hơi",
+    "b": "Bia chai",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-012",
+    "a": "Soju",
+    "b": "Sake",
+    "topic": "Đồ uống",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-013",
+    "a": "Đá bào",
+    "b": "Kem",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-014",
+    "a": "Matcha đá xay",
+    "b": "Cà phê đá xay",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-015",
+    "a": "Milo",
+    "b": "Cacao",
+    "topic": "Đồ uống",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-016",
+    "a": "Trà sữa thái xanh",
+    "b": "Trà sữa thái đỏ",
+    "topic": "Đồ uống",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-017",
+    "a": "Nước ép bưởi",
+    "b": "Nước ép cam",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-018",
+    "a": "Nước mật ong",
+    "b": "Nước đường",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-019",
+    "a": "Sữa ngô",
+    "b": "Sữa đậu phộng",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-020",
+    "a": "Nước vối",
+    "b": "Trà đá",
+    "topic": "Đồ uống",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-021",
+    "a": "Trà nóng",
+    "b": "Nước ấm",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-022",
+    "a": "Rượu trắng",
+    "b": "Rượu thuốc",
+    "topic": "Đồ uống",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-023",
+    "a": "Cocktail",
+    "b": "Mocktail",
+    "topic": "Đồ uống",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-024",
+    "a": "Sữa hạt",
+    "b": "Sữa đậu nành",
+    "topic": "Đồ uống",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "drinks-plus-025",
+    "a": "Hồng trà",
+    "b": "Lục trà",
+    "topic": "Đồ uống",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

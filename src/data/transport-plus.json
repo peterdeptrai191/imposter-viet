@@ -1,0 +1,192 @@
+[
+  {
+    "id": "transport-plus-001",
+    "a": "Xe tay ga",
+    "b": "Xe số",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-002",
+    "a": "Taxi",
+    "b": "Xe ôm",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-003",
+    "a": "Xe buýt",
+    "b": "Xe limousine",
+    "topic": "Phương tiện",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-004",
+    "a": "Xe giường nằm",
+    "b": "Xe ghế ngồi",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-005",
+    "a": "Thuyền",
+    "b": "Bè",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-006",
+    "a": "Xe đạp đôi",
+    "b": "Xe đạp thể thao",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-007",
+    "a": "Xe rác",
+    "b": "Xe tưới cây",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-008",
+    "a": "Xe kem",
+    "b": "Xe bánh mì",
+    "topic": "Phương tiện",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-009",
+    "a": "Xe scooter",
+    "b": "Ván trượt",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-010",
+    "a": "Xe 4 chỗ",
+    "b": "Xe 7 chỗ",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-011",
+    "a": "Xe bán tải",
+    "b": "Xe tải nhỏ",
+    "topic": "Phương tiện",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-012",
+    "a": "Xe đồ chơi",
+    "b": "Xe điều khiển",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-013",
+    "a": "Biển số xe",
+    "b": "Bằng lái xe",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-014",
+    "a": "Đèn xanh",
+    "b": "Đèn đỏ",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-015",
+    "a": "Xăng",
+    "b": "Dầu",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-016",
+    "a": "Trạm thu phí",
+    "b": "Trạm xăng",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-017",
+    "a": "Cầu",
+    "b": "Hầm",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-018",
+    "a": "Đường cao tốc",
+    "b": "Quốc lộ",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "transport-plus-019",
+    "a": "Vé xe",
+    "b": "Vé máy bay",
+    "topic": "Phương tiện",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]

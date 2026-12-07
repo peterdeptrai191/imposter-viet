@@ -1,0 +1,192 @@
+[
+  {
+    "id": "music-plus-001",
+    "a": "Bolero",
+    "b": "Nhạc trẻ",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-002",
+    "a": "Nhạc Trịnh",
+    "b": "Nhạc indie",
+    "topic": "Âm nhạc",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-003",
+    "a": "Kpop",
+    "b": "Vpop",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-004",
+    "a": "Nhạc remix",
+    "b": "Nhạc lofi",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-005",
+    "a": "Bài hát ru",
+    "b": "Nhạc thiếu nhi",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-006",
+    "a": "Bài hát chúc mừng sinh nhật",
+    "b": "Nhạc đám cưới",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-007",
+    "a": "Ghi ta điện",
+    "b": "Ghi ta thùng",
+    "topic": "Âm nhạc",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-008",
+    "a": "Kèn",
+    "b": "Sáo",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-009",
+    "a": "Ca sĩ",
+    "b": "Nhạc sĩ",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-010",
+    "a": "DJ",
+    "b": "MC",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-011",
+    "a": "Ban nhạc",
+    "b": "Nhóm nhạc",
+    "topic": "Âm nhạc",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-012",
+    "a": "Album",
+    "b": "Đĩa đơn",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-013",
+    "a": "Loa kéo",
+    "b": "Loa bluetooth",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-014",
+    "a": "Micro không dây",
+    "b": "Micro có dây",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-015",
+    "a": "Nhạc chuông",
+    "b": "Nhạc chờ",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-016",
+    "a": "Hát nhép",
+    "b": "Hát live",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-017",
+    "a": "Nhảy hiện đại",
+    "b": "Múa ba lê",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-018",
+    "a": "Nhảy dân vũ",
+    "b": "Aerobic",
+    "topic": "Âm nhạc",
+    "difficulty": "easy",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  },
+  {
+    "id": "music-plus-019",
+    "a": "Hát đối",
+    "b": "Rap battle",
+    "topic": "Âm nhạc",
+    "difficulty": "medium",
+    "source": "builtin",
+    "aliasesA": [],
+    "aliasesB": []
+  }
+]
