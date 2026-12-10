@@ -47,7 +47,7 @@ export const ROLE_INFO: Record<Role, RoleInfo> = {
     short: "Nhận từ B gần giống, giấu mình.",
     power:
       "Nhận một từ gần giống nhưng khác từ của dân. Không được báo mình là imposter.",
-    win: "Thắng khi số imposter còn sống bằng hoặc nhiều hơn số người còn lại. Imposter cuối bị loại được đoán từ của dân (nếu bật).",
+    win: "Thắng khi số imposter còn sống bằng hoặc nhiều hơn số người còn lại.",
   },
   leader: {
     name: "Thủ lĩnh",
@@ -67,7 +67,7 @@ export const ROLE_INFO: Record<Role, RoleInfo> = {
     short: "Không có từ, phải bịa theo người khác.",
     power:
       "Không nhận được từ nào. Nghe người khác mô tả để đoán và giả vờ như mình biết.",
-    win: "Khi bị loại được đoán từ của dân một lần: đúng là thắng một mình. Cũng thắng nếu sống sót đến khi chỉ còn 2 người.",
+    win: "Thắng một mình nếu sống sót đến khi chỉ còn 2 người. Bị loại là thua.",
   },
   jester: {
     name: "Chú Hề",

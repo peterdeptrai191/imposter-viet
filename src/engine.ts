@@ -318,16 +318,8 @@ export function transition(current: Game, a: Action): Game {
         );
         break;
       }
-      if (r === "mrwhite") {
-        g.guesser = "mrwhite";
-        g.stage = "guess";
-        break;
-      }
       const win = winner(g.players);
-      if (win === "civilian" && p.imposter && g.settings.lastGuess) {
-        g.guesser = "imposter";
-        g.stage = "guess";
-      } else if (win) end(g, win, reasonFor(g, win));
+      if (win) end(g, win, reasonFor(g, win));
       else g.stage = "eliminated";
       break;
     }

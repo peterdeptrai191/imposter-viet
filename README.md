@@ -36,7 +36,7 @@ npm run preview  # Xem bản production tại địa chỉ Vite in ra
 4. Mỗi người còn chơi mô tả một câu ngắn, không nói từ bí mật. Hết giờ chỉ báo, nhóm tự chuyển lượt. Sau đó thảo luận và chuyền máy bỏ phiếu kín. Có thể sửa lựa chọn trước khi xác nhận. Không tự bầu.
 5. Người nhiều phiếu nhất bị loại và công bố vai. Người bị loại không mô tả/bỏ phiếu nữa. Khi hòa, ứng viên giải thích thêm và mọi người còn sống bầu lại giữa các ứng viên hòa. Hòa lần nữa thì không loại ai, chuyển vòng mới.
 6. Dân thường thắng khi không còn imposter. Nếu còn imposter và số imposter sống bằng hoặc lớn hơn dân thường sống, imposter thắng.
-7. Nếu bật đoán cuối, **chỉ imposter cuối cùng vừa bị loại** được đoán đúng một lần. Không tiết lộ đáp án trước bước này. Nhóm có thể xác nhận cách gọi tương đương. Người đã bị loại không được gợi ý.
+7. Không có lượt đoán từ: imposter cuối cùng bị loại là dân thường thắng ngay (ở chế độ Mở rộng, dân phải loại cả Mr. White).
 
 ### Chế độ Mở rộng: vai đặc biệt
 
@@ -45,7 +45,7 @@ npm run preview  # Xem bản production tại địa chỉ Vite in ra
 | Vai | Phe | Nhận gì | Thắng khi |
 | --- | --- | --- | --- |
 | Thủ lĩnh (tối đa 1) | Imposter | Từ B + tên các imposter khác | Thắng cùng phe imposter |
-| Mr. White (tối đa 2) | Một mình | Không có từ | Bị loại rồi đoán đúng từ dân, hoặc sống tới khi còn 2 người |
+| Mr. White (tối đa 2) | Một mình | Không có từ | Sống sót tới khi chỉ còn 2 người |
 | Chú Hề (tối đa 1) | Một mình | Từ A, biết mình là Chú Hề | Bị bầu loại là thắng ngay |
 | Thầy bói (tối đa 2) | Dân | Từ A + tên 1 người chắc chắn là dân | Thắng cùng phe dân |
 
@@ -57,7 +57,7 @@ Một hoặc nhiều imposter cùng nhận từ B; dân thường nhận từ A.
 
 Kho có **2.282 từ/cụm từ riêng biệt, 1.183 cặp không đảo chiều trùng, 25 chủ đề**. Các tệp `*-plus.json` là bộ cặp từ thông dụng, dễ nhầm bổ sung tháng 12/2026. Báo cáo thực tế ở `reports/data-audit.json`; lệnh `npm run check` cập nhật báo cáo. Kho tách theo chủ đề trong `src/data/*.json`. Bộ lọc dùng độ khó Dễ/Vừa/Khó/Trộn và một/nhiều/tất cả chủ đề.
 
-Trong app, mở **Kho từ → Thêm cặp từ**, hoặc sao chép cặp có sẵn thành bản tự tạo. Chỉ cặp tự tạo được sửa/xóa. Nhập JSON có bước xem trước, bỏ qua cặp trùng/đảo chiều và cấp ID mới khi trùng ID, không ghi đè âm thầm. Xuất chỉ chứa bộ tự tạo. Cách gọi tương đương chỉ dùng để so đáp án đoán cuối, vẫn giữ dấu tiếng Việt, không phân biệt hoa/thường hoặc khoảng trắng thừa.
+Trong app, mở **Kho từ → Thêm cặp từ**, hoặc sao chép cặp có sẵn thành bản tự tạo. Chỉ cặp tự tạo được sửa/xóa. Nhập JSON có bước xem trước, bỏ qua cặp trùng/đảo chiều và cấp ID mới khi trùng ID, không ghi đè âm thầm. Xuất chỉ chứa bộ tự tạo.
 
 Ví dụ tệp nhập (cũng dùng được mảng trực tiếp):
 

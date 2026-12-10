@@ -618,12 +618,9 @@ function App() {
               <strong>Imposter thắng</strong> khi số imposter còn sống lớn hơn
               hoặc bằng số dân thường còn sống.
             </p>
-            <h2>Lượt đoán lật kèo</h2>
             <p>
-              Nếu bật, chỉ imposter cuối cùng vừa bị loại được đoán từ dân
-              thường đúng một lần. Đoán đúng, cả phe imposter thắng. Nhóm có thể
-              xác nhận đáp án tương đương khi máy chưa nhận. Những người đã bị
-              loại không được gợi ý.
+              Không có lượt đoán từ: imposter cuối cùng bị loại là dân thường
+              thắng ngay. Ở chế độ mở rộng, dân phải loại cả Mr. White.
             </p>
             <h2>Chế độ mở rộng: vai đặc biệt</h2>
             <p>
@@ -1122,12 +1119,6 @@ function Setup({
           </div>
         )}
         <Toggle
-          title="Đoán từ để lật kèo"
-          desc="Chỉ imposter cuối cùng vừa bị loại được đoán một lần."
-          value={s.lastGuess}
-          onChange={(v) => set("lastGuess", v)}
-        />
-        <Toggle
           title="Giảm lặp vai imposter"
           desc="Giảm xác suất nhận vai liên tiếp, không bảo đảm miễn vai."
           value={s.reduceRepeat}
@@ -1183,7 +1174,7 @@ function GameView({
             ? `Đồng đội imposter: ${me.knows.map(name).join(", ")}.`
             : "Bạn là imposter duy nhất."
           : myRole === "mrwhite"
-            ? "Nghe người khác rồi bịa theo. Bị loại được đoán từ."
+            ? "Nghe người khác rồi bịa theo. Sống tới khi còn 2 người là thắng."
             : myRole === "jester"
               ? "Hãy khiến cả bàn bầu loại bạn."
               : undefined;

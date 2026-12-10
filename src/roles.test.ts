@@ -120,27 +120,20 @@ describe("Vai đặc biệt", () => {
     expect(g.stage).toBe("ended");
     expect(g.winner).toBe("jester");
   });
-  it("Mr. White bị loại được đoán: đúng thì thắng", () => {
+  it("Mr. White bị loại không được đoán, ván tiếp tục rồi dân thắng khi hết kẻ địch", () => {
     let g = start({ mrwhite: 1 });
     g = voteOut(g, find(g, "mrwhite").id);
-    expect(g.stage).toBe("guess");
-    expect(g.guesser).toBe("mrwhite");
-    const civ = g.swapped ? g.pair.b : g.pair.a;
-    g = step(g, "guess", { answer: civ });
-    expect(g.winner).toBe("mrwhite");
-  });
-  it("Mr. White đoán sai thì ván tiếp tục, rồi dân thắng khi hết kẻ địch", () => {
-    let g = start({ mrwhite: 1 });
-    g = voteOut(g, find(g, "mrwhite").id);
-    g = step(g, "guess", { answer: "sai bét" });
-    g = step(g, "rejectGuess");
     expect(g.stage).toBe("eliminated");
     g = step(g, "continue");
     g = voteOut(g, find(g, "imposter").id);
-    expect(g.stage).toBe("guess");
-    expect(g.guesser).toBe("imposter");
-    g = step(g, "guess", { answer: "không đúng" });
-    g = step(g, "rejectGuess");
+    expect(g.winner).toBe("civilian");
+  });
+  it("Mr. White là kẻ địch cuối cùng bị loại thì dân thắng ngay", () => {
+    let g = start({ mrwhite: 1 });
+    g = voteOut(g, find(g, "imposter").id);
+    expect(g.stage).toBe("eliminated");
+    g = step(g, "continue");
+    g = voteOut(g, find(g, "mrwhite").id);
     expect(g.winner).toBe("civilian");
   });
   it("loại hết imposter nhưng Mr. White còn sống thì chưa kết thúc", () => {

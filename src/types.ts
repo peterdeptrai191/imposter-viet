@@ -108,7 +108,7 @@ export const defaults: Settings = {
   describeSeconds: 20,
   discussSeconds: 90,
   timers: true,
-  lastGuess: true,
+  lastGuess: false,
   reduceRepeat: true,
   sound: true,
   mode: "classic",

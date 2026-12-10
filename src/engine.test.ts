@@ -143,29 +143,17 @@ describe("Máy trạng thái và luật nhiều imposter", () => {
   it("ưu tiên thắng dân thường khi không còn imposter", () => {
     expect(winner([])).toBe("civilian");
   });
-  it("chỉ imposter cuối vừa bị loại mới được đoán, giữ kín đáp án", () => {
+  it("loại imposter cuối là dân thắng ngay, không có lượt đoán", () => {
     let g = start(2);
-    g.settings.lastGuess = true;
+    g.settings.lastGuess = true; // bản lưu cũ còn bật vẫn không được đoán
     const ids = g.players.filter((p) => p.imposter).map((p) => p.id);
     g = voteOut(g, ids[0]);
     expect(g.stage).toBe("eliminated");
     g = step(g, "continue");
     g = voteOut(g, ids[1]);
-    expect(g.stage).toBe("guess");
-    const answer = g.swapped ? pair.b : "  CAFE  ";
-    g = step(g, "guess", { answer });
-    expect(g.winner).toBe("imposter");
-    expect(step(g, "guess", { answer: "sai" })).toEqual(g);
-  });
-  it("đoán sai chỉ một lần, cho nhóm xác nhận tương đương", () => {
-    let g = start();
-    g.settings.lastGuess = true;
-    g = voteOut(g, g.players.find((p) => p.imposter)!.id);
-    g = step(g, "guess", { answer: "khác hẳn" });
-    expect(g.stage).toBe("guessReview");
-    expect(step(g, "guess", { answer: "lần hai" })).toEqual(g);
-    expect(step(g, "acceptGuess").winner).toBe("imposter");
-    expect(step(g, "rejectGuess").winner).toBe("civilian");
+    expect(g.stage).toBe("ended");
+    expect(g.winner).toBe("civilian");
+    expect(step(g, "guess", { answer: "cafe" })).toEqual(g);
   });
   it("khóa trạng thái, phiên bản cũ, tự bầu và phiếu người bị loại", () => {
     let g = start();
