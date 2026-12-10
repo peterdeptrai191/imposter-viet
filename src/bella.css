@@ -1127,3 +1127,221 @@ button:disabled {
     font-size: 7px;
   }
 }
+
+/* ===== Vai đặc biệt (chế độ mở rộng) ===== */
+.role-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  border-radius: 50%;
+  color: var(--navy);
+  border: 2px solid var(--navy);
+}
+.mode-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 5px;
+  background: var(--raised);
+  border-radius: 18px;
+  margin-bottom: 14px;
+}
+.mode-tabs button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 11px 8px;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
+  color: var(--cream);
+  font-family: "Baloo 2", system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 16px;
+  cursor: pointer;
+}
+.mode-tabs button small {
+  font-family: "Be Vietnam Pro", system-ui, sans-serif;
+  font-weight: 400;
+  font-size: 11px;
+  color: var(--muted);
+}
+.mode-tabs button.selected {
+  background: var(--lime);
+  color: var(--navy);
+}
+.mode-tabs button.selected small {
+  color: var(--navy);
+}
+.role-list {
+  display: grid;
+  gap: 8px;
+}
+.role-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  background: var(--raised);
+  border-radius: 16px;
+}
+.role-row-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.role-row-text strong {
+  font-size: 15px;
+}
+.role-row-text small {
+  font-size: 11px;
+  color: var(--muted);
+}
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.stepper button {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid var(--navy);
+  background: var(--lime);
+  color: var(--navy);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.stepper button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+.stepper span {
+  min-width: 22px;
+  text-align: center;
+  font-weight: 800;
+  font-size: 17px;
+}
+.role-note {
+  margin-top: 10px;
+  color: var(--muted);
+}
+.role-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px 3px 3px;
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--cream);
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.role-info {
+  font-style: normal;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  max-width: 100%;
+  margin-bottom: 4px;
+}
+.progress-label {
+  align-items: center;
+}
+.role-help-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  margin: -6px -8px -6px 8px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--lime);
+  color: var(--navy);
+  cursor: pointer;
+}
+.role-help-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.role-help-head h2 {
+  margin: 0;
+}
+.role-help-list {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.role-help-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 12px;
+  background: var(--raised);
+  border-radius: 16px;
+}
+.role-help-item strong {
+  font-size: 16px;
+}
+.role-help-item strong small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.role-team {
+  display: block;
+  font-size: 11px;
+  color: var(--lime);
+  margin-bottom: 4px;
+}
+.role-help-item p {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--cream);
+}
+.role-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 8px;
+}
+.role-result {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  background: var(--raised);
+  border-radius: 14px;
+  min-width: 0;
+}
+.role-result b {
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.role-result-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.role-result small {
+  font-size: 10.5px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.role-result.out b {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+.phase-art .role-icon {
+  border-width: 3px;
+}

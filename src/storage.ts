@@ -1,5 +1,7 @@
 import { defaults, norm, type Store, type Pair, type Game } from "./types";
+import { roleMax } from "./engine";
 export const KEY = "imposter-viet-v1";
+const ROLES = ["civilian", "imposter", "mrwhite", "jester", "seer", "leader"];
 export const fresh = (): Store => ({
   version: 1,
   names: Array.from({ length: 8 }, () => ""),
@@ -65,7 +67,13 @@ export function validGame(x: unknown): x is Game {
           !!norm(p.name) &&
           typeof p.id === "string" &&
           typeof p.imposter === "boolean" &&
-          typeof p.alive === "boolean",
+          typeof p.alive === "boolean" &&
+          (p.role === undefined ||
+            (ROLES.includes(p.role) &&
+              p.imposter === (p.role === "imposter" || p.role === "leader"))) &&
+          (p.knows === undefined ||
+            (Array.isArray(p.knows) &&
+              p.knows.every((k) => typeof k === "string"))),
       )
     )
       return false;
@@ -131,7 +139,7 @@ export function validGame(x: unknown): x is Game {
       (["eliminated", "guess", "guessReview"].includes(g.stage) &&
         !ids.has(g.eliminated || "")) ||
       (g.stage === "ended" &&
-        !["civilian", "imposter"].includes(g.winner || ""))
+        !["civilian", "imposter", "mrwhite", "jester"].includes(g.winner || ""))
     )
       return false;
     if (
@@ -226,6 +234,12 @@ export function loadStore(): Store {
     ] as const) {
       if (typeof settings[key] !== "boolean") settings[key] = defaults[key];
     }
+    if (!["classic", "extended"].includes(settings.mode))
+      settings.mode = defaults.mode;
+    const r = { ...defaults.roles, ...(settings.roles || {}) };
+    for (const k of Object.keys(roleMax) as (keyof typeof roleMax)[])
+      r[k] = Math.max(0, Math.min(roleMax[k], Math.floor(Number(r[k])) || 0));
+    settings.roles = r;
     const game = validGame(s.game) ? s.game : null;
     return {
       ...base,

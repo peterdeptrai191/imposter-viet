@@ -23,6 +23,7 @@ import {
   WifiOff,
   EyeOff,
   Flag,
+  CircleHelp,
 } from "lucide-react";
 import { useRegisterSW } from "virtual:pwa-register/react";
 import { builtin, topics, difficultyLabel } from "./data";
@@ -48,6 +49,20 @@ import {
 } from "./engine";
 import { fresh, loadStore, previewImport, saveStore } from "./storage";
 import { Countdown, RevealCard } from "./components";
+import {
+  ModeSetup,
+  ROLE_INFO,
+  RoleHelp,
+  RoleIcon,
+  rolesInSettings,
+} from "./roles";
+import { activeRoles, roleOf, validateRoles } from "./engine";
+const winnerName = {
+  civilian: "Dân thường",
+  imposter: "Imposter",
+  mrwhite: "Mr. White",
+  jester: "Chú Hề",
+};
 type Page =
   | "home"
   | "players"
@@ -496,7 +511,13 @@ function App() {
           <button
             className="btn primary full"
             disabled={
-              !filterPairs([...builtin, ...store.custom], store.settings).length
+              !filterPairs([...builtin, ...store.custom], store.settings)
+                .length ||
+              !!validateRoles(
+                store.names.length,
+                store.settings.imposters,
+                activeRoles(store.settings),
+              )
             }
             onClick={begin}
           >
@@ -604,6 +625,20 @@ function App() {
               xác nhận đáp án tương đương khi máy chưa nhận. Những người đã bị
               loại không được gợi ý.
             </p>
+            <h2>Chế độ mở rộng: vai đặc biệt</h2>
+            <p>
+              Ở màn thiết lập, chọn tab <strong>Mở rộng</strong> để thêm vai đặc
+              biệt và chỉnh số lượng từng vai. Người có vai đặc biệt được báo
+              vai lúc xem từ; dân thường và imposter thường thì không.
+            </p>
+            <ul>
+              {(["leader", "mrwhite", "jester", "seer"] as const).map((r) => (
+                <li key={r}>
+                  <strong>{ROLE_INFO[r].name}:</strong> {ROLE_INFO[r].power}{" "}
+                  {ROLE_INFO[r].win}
+                </li>
+              ))}
+            </ul>
             <h2>Nếu hòa phiếu</h2>
             <p>
               Các ứng viên hòa giải thích thêm, sau đó mọi người còn sống bỏ
@@ -654,8 +689,7 @@ function App() {
                   </span>
                   <span>
                     <strong>
-                      {g.winner === "civilian" ? "Dân thường" : "Imposter"}{" "}
-                      chiến thắng
+                      {winnerName[g.winner || "civilian"]} chiến thắng
                     </strong>
                     <small>
                       {new Date(g.createdAt).toLocaleString("vi-VN")} ·{" "}
@@ -960,26 +994,17 @@ function Setup({
         <div className="summary">
           <Users size={22} />
           <strong>
-            {count} người · {s.imposters} imposter · {count - s.imposters} dân
-            thường
+            {count} người ·{" "}
+            {rolesInSettings(count, s)
+              .map(([r, c]) => `${c} ${ROLE_INFO[r].name.toLowerCase()}`)
+              .join(" · ")}
           </strong>
         </div>
-        <label className="field">
-          Số imposter{" "}
-          <select
-            value={s.imposters}
-            onChange={(e) => set("imposters", +e.target.value)}
-          >
-            {Array.from({ length: maxImposters(count) }, (_, i) => (
-              <option key={i} value={i + 1}>
-                {i + 1} imposter
-              </option>
-            ))}
-          </select>
-        </label>
+        <ModeSetup settings={s} count={count} onChange={onChange} />
         <p className="callout">
-          Dân thường thắng khi loại hết imposter. Imposter thắng khi số người
-          còn sống của phe mình bằng hoặc vượt dân thường.
+          {s.mode === "extended"
+            ? "Chế độ mở rộng: các vai đặc biệt được báo vai lúc xem từ. Dân thường và imposter thường vẫn không biết vai của mình. Bấm nút ? ở màn xem từ để xem giải thích."
+            : "Dân thường thắng khi loại hết imposter. Imposter thắng khi số người còn sống của phe mình bằng hoặc vượt dân thường."}
         </p>
       </div>
       <div className="panel">
@@ -1131,7 +1156,8 @@ function GameView({
 }) {
   const [open, setOpen] = useState(false),
     [target, setTarget] = useState(""),
-    [answer, setAnswer] = useState("");
+    [answer, setAnswer] = useState(""),
+    [help, setHelp] = useState(false);
   const guard = useRef(false);
   useEffect(() => {
     setOpen(false);
@@ -1145,7 +1171,22 @@ function GameView({
     guard.current = true;
     act({ type: "ballot", target });
   };
-  if (g.stage === "reveal")
+  if (g.stage === "reveal") {
+    const me = g.players[g.cursor],
+      myRole = roleOf(me),
+      special = !["civilian", "imposter"].includes(myRole);
+    const info =
+      myRole === "seer"
+        ? `${name(me.knows?.[0] || "")} chắc chắn là dân thường.`
+        : myRole === "leader"
+          ? me.knows?.length
+            ? `Đồng đội imposter: ${me.knows.map(name).join(", ")}.`
+            : "Bạn là imposter duy nhất."
+          : myRole === "mrwhite"
+            ? "Nghe người khác rồi bịa theo. Bị loại được đoán từ."
+            : myRole === "jester"
+              ? "Hãy khiến cả bàn bầu loại bạn."
+              : undefined;
     return (
       <>
         <div className="progress-label">
@@ -1153,6 +1194,13 @@ function GameView({
           <span>
             {g.cursor + 1} / {g.players.length}
           </span>
+          <button
+            className="role-help-btn"
+            aria-label="Giải thích các vai"
+            onClick={() => setHelp(true)}
+          >
+            <CircleHelp size={20} />
+          </button>
         </div>
         <div className="progress">
           <i style={{ width: `${(g.cursor / g.players.length) * 100}%` }} />
@@ -1160,12 +1208,18 @@ function GameView({
         <RevealCard
           key={g.cursor}
           name={g.players[g.cursor].name}
-          word={secret(g, g.players[g.cursor].id)}
+          word={secret(g, me.id)}
+          role={special ? myRole : undefined}
+          info={info}
           onContinue={() => act({ type: "seen" })}
           last={g.cursor === g.players.length - 1}
         />
+        {help && (
+          <RoleHelp roles={gameRoles(g)} onClose={() => setHelp(false)} />
+        )}
       </>
     );
+  }
   if (g.stage === "ended")
     return (
       <div className="narrow center">
@@ -1358,10 +1412,10 @@ function GameView({
             <Heading
               tag="MỘT NGƯỜI RỜI CUỘC CHƠI"
               title={eliminated!.name}
-              desc={`Là ${eliminated!.imposter ? "imposter" : "dân thường"}. Chưa tiết lộ từ bí mật.`}
+              desc={`Là ${ROLE_INFO[roleOf(eliminated!)].name}. Chưa tiết lộ từ bí mật.`}
             />
             <div className="phase-art">
-              <Flag size={60} />
+              <RoleIcon role={roleOf(eliminated!)} size={52} />
             </div>
             <p className="muted">Người bị loại dừng mô tả và bỏ phiếu.</p>
             <button
@@ -1377,7 +1431,11 @@ function GameView({
             <Heading
               tag="CƠ HỘI LẬT KÈO CUỐI CÙNG"
               title={`${eliminated!.name}, đoán nào!`}
-              desc="Bạn là imposter cuối cùng vừa bị loại. Đoán từ của dân thường đúng một lần để cả phe chiến thắng."
+              desc={
+                g.guesser === "mrwhite"
+                  ? "Bạn là Mr. White. Đoán đúng từ của dân thường một lần để thắng một mình."
+                  : "Bạn là imposter cuối cùng vừa bị loại. Đoán từ của dân thường đúng một lần để cả phe chiến thắng."
+              }
             />
             <p className="callout">
               Những người đã bị loại không được gợi ý. Chưa ai được xem đáp án.
@@ -1431,7 +1489,10 @@ function GameView({
               className="btn primary full"
               onClick={() => act({ type: "rejectGuess" })}
             >
-              Đáp án sai · Dân thường thắng <ArrowRight size={18} />
+              {g.guesser === "mrwhite"
+                ? "Đáp án sai · Tiếp tục"
+                : "Đáp án sai · Dân thường thắng"}{" "}
+              <ArrowRight size={18} />
             </button>
           </>
         )}
@@ -1451,6 +1512,16 @@ function GameView({
       </div>
     </div>
   );
+}
+function gameRoles(g: Game) {
+  const count: Partial<Record<keyof typeof ROLE_INFO, number>> = {};
+  g.players.forEach((p) => {
+    const r = roleOf(p);
+    count[r] = (count[r] || 0) + 1;
+  });
+  return (Object.keys(ROLE_INFO) as (keyof typeof ROLE_INFO)[])
+    .filter((r) => count[r])
+    .map((r) => [r, count[r]!] as [keyof typeof ROLE_INFO, number]);
 }
 function VoteCounts({
   g,
@@ -1481,7 +1552,7 @@ function Results({ g }: { g: Game }) {
       <div className="winner-card">
         <Heading
           tag="HẠ MÀN · LÒNG TIN ĐÃ ĐƯỢC THỬ"
-          title={`${g.winner === "civilian" ? "Dân thường" : "Imposter"} chiến thắng!`}
+          title={`${winnerName[g.winner || "civilian"]} chiến thắng!`}
           desc={g.reason}
         />
         <BellaLogo small />
@@ -1497,14 +1568,24 @@ function Results({ g }: { g: Game }) {
         </div>
       </div>
       <div className="panel">
-        <h3>Những imposter của ván này</h3>
-        <div className="chips centered">
-          {g.players
-            .filter((p) => p.imposter)
+        <h3>Vai của mọi người</h3>
+        <div className="role-results">
+          {[...g.players]
+            .sort(
+              (a, b) =>
+                Number(roleOf(a) === "civilian") -
+                Number(roleOf(b) === "civilian"),
+            )
             .map((p) => (
-              <span className="chip selected" key={p.id}>
-                <EyeOff size={15} />
-                {p.name}
+              <span
+                className={`role-result ${!p.alive ? "out" : ""}`}
+                key={p.id}
+              >
+                <RoleIcon role={roleOf(p)} size={16} />
+                <span className="role-result-text">
+                  <b>{p.name}</b>
+                  <small>{ROLE_INFO[roleOf(p)].name}</small>
+                </span>
               </span>
             ))}
         </div>
@@ -1521,7 +1602,10 @@ function Results({ g }: { g: Game }) {
               <VoteCounts g={g} event={e} />
               <p>
                 {e.eliminated
-                  ? `${g.players.find((p) => p.id === e.eliminated)?.name} bị loại · ${e.role ? "Imposter" : "Dân thường"}`
+                  ? (() => {
+                      const p = g.players.find((p) => p.id === e.eliminated)!;
+                      return `${p.name} bị loại · ${ROLE_INFO[roleOf(p)].name}`;
+                    })()
                   : e.tied.length > 1
                     ? "Hòa phiếu"
                     : "Chưa loại người"}

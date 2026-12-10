@@ -1,4 +1,13 @@
 export type Difficulty = "easy" | "medium" | "hard";
+export type Role =
+  "civilian" | "imposter" | "mrwhite" | "jester" | "seer" | "leader";
+export type RoleCounts = {
+  leader: number;
+  mrwhite: number;
+  jester: number;
+  seer: number;
+};
+export type Winner = "civilian" | "imposter" | "mrwhite" | "jester";
 export type Pair = {
   id: string;
   a: string;
@@ -20,12 +29,16 @@ export type Settings = {
   lastGuess: boolean;
   reduceRepeat: boolean;
   sound: boolean;
+  mode: "classic" | "extended";
+  roles: RoleCounts;
 };
 export type Player = {
   id: string;
   name: string;
   imposter: boolean;
   alive: boolean;
+  role?: Role;
+  knows?: string[];
 };
 export type VoteEvent = {
   round: number;
@@ -68,7 +81,8 @@ export type Game = {
   events: VoteEvent[];
   eliminated?: string;
   guess?: string;
-  winner?: "civilian" | "imposter";
+  guesser?: "imposter" | "mrwhite";
+  winner?: Winner;
   reason?: string;
   timer: Timer;
   createdAt: number;
@@ -97,6 +111,8 @@ export const defaults: Settings = {
   lastGuess: true,
   reduceRepeat: true,
   sound: true,
+  mode: "classic",
+  roles: { leader: 0, mrwhite: 0, jester: 0, seer: 0 },
 };
 export const norm = (s: string) =>
   s.normalize("NFC").trim().replace(/\s+/g, " ").toLocaleLowerCase("vi");

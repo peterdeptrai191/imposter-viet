@@ -1,5 +1,48 @@
-import { type Game, type Settings, type Pair, type Timer, norm } from "./types";
+import {
+  type Game,
+  type Settings,
+  type Pair,
+  type Timer,
+  type Role,
+  type RoleCounts,
+  type Winner,
+  norm,
+} from "./types";
 export const maxImposters = (n: number) => Math.max(1, Math.floor((n - 1) / 2));
+export const noRoles: RoleCounts = {
+  leader: 0,
+  mrwhite: 0,
+  jester: 0,
+  seer: 0,
+};
+export const roleMax: RoleCounts = {
+  leader: 1,
+  mrwhite: 2,
+  jester: 1,
+  seer: 2,
+};
+/** Vai đặc biệt đang dùng: chế độ Truyền thống luôn không có vai đặc biệt. */
+export const activeRoles = (s: Pick<Settings, "mode" | "roles">): RoleCounts =>
+  s.mode === "extended" ? { ...noRoles, ...s.roles } : { ...noRoles };
+export const roleOf = (p: { role?: Role; imposter: boolean }): Role =>
+  p.role ?? (p.imposter ? "imposter" : "civilian");
+/** Số dân thường không có vai đặc biệt. */
+export const plainCivilians = (n: number, imposters: number, r: RoleCounts) =>
+  n - imposters - r.leader - r.mrwhite - r.jester - r.seer;
+/** Trả về chuỗi lỗi nếu cấu hình vai không hợp lệ với n người. */
+export function validateRoles(n: number, imposters: number, r: RoleCounts) {
+  if (!Number.isInteger(imposters) || imposters < 1)
+    return "Cần ít nhất 1 imposter.";
+  for (const k of Object.keys(roleMax) as (keyof RoleCounts)[])
+    if (!Number.isInteger(r[k]) || r[k] < 0 || r[k] > roleMax[k])
+      return "Số lượng vai đặc biệt không hợp lệ.";
+  const enemies = imposters + r.leader + r.mrwhite;
+  if (enemies > maxImposters(n))
+    return `Với ${n} người, tổng imposter, Thủ lĩnh và Mr. White tối đa là ${maxImposters(n)}.`;
+  if (plainCivilians(n, imposters, r) < 1)
+    return "Cần ít nhất 1 dân thường không có vai đặc biệt.";
+  return "";
+}
 export function validateNames(names: string[]) {
   if (names.length < 3 || names.length > 20)
     return "Cần từ 3 đến 20 người chơi.";
@@ -36,35 +79,70 @@ export function assignRoles(
   history: Record<string, number> = {},
   reduce = true,
   random = Math.random,
+  extra: RoleCounts = noRoles,
 ) {
-  if (validateNames(names) || count < 1 || count > maxImposters(names.length))
-    throw Error("Cấu hình người chơi không hợp lệ.");
+  if (validateNames(names)) throw Error("Cấu hình người chơi không hợp lệ.");
+  const err = validateRoles(names.length, count, extra);
+  if (err) throw Error(err);
+  const faction = count + extra.leader;
   const bag = names.map((name, i) => ({
     i,
     weight: reduce ? 1 / (1 + (history[norm(name)] || 0) * 2) : 1,
   }));
   const chosen = new Set<number>();
-  while (chosen.size < count) {
+  while (chosen.size < faction) {
     let target = random() * bag.reduce((sum, p) => sum + p.weight, 0);
     let at = bag.findIndex((p) => (target -= p.weight) < 0);
     if (at < 0) at = bag.length - 1;
     chosen.add(bag[at].i);
     bag.splice(at, 1);
   }
-  return names.map((name, i) => ({
+  const roles: Role[] = names.map((_, i) =>
+    chosen.has(i) ? "imposter" : "civilian",
+  );
+  const pick = (pool: number[]) =>
+    pool.splice(Math.floor(random() * pool.length), 1)[0];
+  const imp = [...chosen];
+  for (let k = 0; k < extra.leader; k++) roles[pick(imp)] = "leader";
+  const rest = names.map((_, i) => i).filter((i) => !chosen.has(i));
+  for (const role of ["mrwhite", "jester", "seer"] as const)
+    for (let k = 0; k < extra[role]; k++) roles[pick(rest)] = role;
+  const players = names.map((name, i) => ({
     id: `p${i}`,
     name: name.trim().replace(/\s+/g, " "),
-    imposter: chosen.has(i),
+    imposter: roles[i] === "imposter" || roles[i] === "leader",
     alive: true,
-  }));
+    role: roles[i],
+  })) as Game["players"];
+  const civilians = players.filter((p) => p.role === "civilian");
+  players.forEach((p) => {
+    if (p.role === "seer")
+      p.knows = [civilians[Math.floor(random() * civilians.length)].id];
+    if (p.role === "leader")
+      p.knows = players
+        .filter((o) => o.imposter && o.id !== p.id)
+        .map((o) => o.id);
+  });
+  return players;
 }
-export function winner(players: Game["players"]) {
+export function winner(players: Game["players"]): Winner | undefined {
   const alive = players.filter((p) => p.alive),
-    im = alive.filter((p) => p.imposter).length;
-  if (im === 0) return "civilian";
-  if (im >= alive.length - im) return "imposter";
+    im = alive.filter((p) => p.imposter).length,
+    white = alive.filter((p) => roleOf(p) === "mrwhite").length;
+  if (im === 0 && white === 0) return "civilian";
+  if (im > 0 && im >= alive.length - im) return "imposter";
+  if (im === 0 && alive.length - white <= 1) return "mrwhite";
   return undefined;
 }
+const reasonFor = (g: Game, w: Winner) =>
+  ({
+    civilian: g.players.some((p) => roleOf(p) === "mrwhite")
+      ? "Tất cả imposter và Mr. White đã bị loại."
+      : "Tất cả imposter đã bị loại.",
+    imposter: "Số imposter còn lại đã bằng hoặc vượt số dân thường.",
+    mrwhite: "Mr. White sống sót đến cuối cùng.",
+    jester: "Chú Hề đã lừa được cả bàn bầu loại mình!",
+  })[w];
 export const timer = (
   seconds: number,
   on: boolean,
@@ -89,6 +167,7 @@ export function createGame(
       roles,
       settings.reduceRepeat,
       random,
+      activeRoles(settings),
     ),
     starter = Math.floor(random() * players.length);
   return {
@@ -113,6 +192,7 @@ export function createGame(
 }
 export const secret = (g: Game, id: string) => {
   const p = g.players.find((p) => p.id === id)!;
+  if (roleOf(p) === "mrwhite") return "";
   return p.imposter !== g.swapped ? g.pair.b : g.pair.a;
 };
 export const civilianWord = (g: Game) => (g.swapped ? g.pair.b : g.pair.a);
@@ -139,7 +219,7 @@ function nextRound(g: Game) {
   g.candidates = [];
   g.timer = timer(g.settings.describeSeconds, g.settings.timers);
 }
-function end(g: Game, win: "civilian" | "imposter", reason: string) {
+function end(g: Game, win: Winner, reason: string) {
   g.stage = "ended";
   g.winner = win;
   g.reason = reason;
@@ -229,17 +309,25 @@ export function transition(current: Game, a: Action): Game {
       g.eliminated = p.id;
       g.events.at(-1)!.eliminated = p.id;
       g.events.at(-1)!.role = p.imposter;
-      const win = winner(g.players);
-      if (win === "civilian" && p.imposter && g.settings.lastGuess)
-        g.stage = "guess";
-      else if (win)
+      const r = roleOf(p);
+      if (r === "jester") {
         end(
           g,
-          win,
-          win === "civilian"
-            ? "Tất cả imposter đã bị loại."
-            : "Số imposter còn lại đã bằng hoặc vượt số dân thường.",
+          "jester",
+          `${p.name} là Chú Hề và đã lừa được cả bàn bầu loại mình!`,
         );
+        break;
+      }
+      if (r === "mrwhite") {
+        g.guesser = "mrwhite";
+        g.stage = "guess";
+        break;
+      }
+      const win = winner(g.players);
+      if (win === "civilian" && p.imposter && g.settings.lastGuess) {
+        g.guesser = "imposter";
+        g.stage = "guess";
+      } else if (win) end(g, win, reasonFor(g, win));
       else g.stage = "eliminated";
       break;
     }
@@ -269,16 +357,32 @@ export function transition(current: Game, a: Action): Game {
         (s) => norm(s) === norm(g.guess!),
       );
       if (correct)
-        end(g, "imposter", "Imposter cuối cùng đoán đúng từ của dân thường.");
+        end(
+          g,
+          g.guesser === "mrwhite" ? "mrwhite" : "imposter",
+          g.guesser === "mrwhite"
+            ? "Mr. White đoán đúng từ của dân thường."
+            : "Imposter cuối cùng đoán đúng từ của dân thường.",
+        );
       else g.stage = "guessReview";
       break;
     }
     case "acceptGuess":
       if (g.stage !== "guessReview") return current;
-      end(g, "imposter", "Nhóm xác nhận đáp án đoán cuối tương đương.");
+      end(
+        g,
+        g.guesser === "mrwhite" ? "mrwhite" : "imposter",
+        "Nhóm xác nhận đáp án đoán cuối tương đương.",
+      );
       break;
     case "rejectGuess":
       if (g.stage !== "guessReview") return current;
+      if (g.guesser === "mrwhite") {
+        const win = winner(g.players);
+        if (win) end(g, win, reasonFor(g, win));
+        else g.stage = "eliminated";
+        break;
+      }
       end(
         g,
         "civilian",

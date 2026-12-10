@@ -1,17 +1,22 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowUp, Check, Pause, Play, Timer as TimerIcon } from "lucide-react";
 import { timeLeft } from "./engine";
-import type { Timer } from "./types";
+import type { Role, Timer } from "./types";
+import { RoleBadge } from "./roles";
 export function RevealCard({
   name,
   word,
   onContinue,
   last,
+  role,
+  info,
 }: {
   name: string;
   word: string;
   onContinue: () => void;
   last: boolean;
+  role?: Role;
+  info?: string;
 }) {
   const [lift, setLift] = useState(0),
     [seen, setSeen] = useState(false),
@@ -98,17 +103,22 @@ export function RevealCard({
         <div className="secret-under" aria-live="off">
           {active && (
             <>
-              <span>Từ của bạn</span>
+              <span>{word ? "Từ của bạn" : "Bạn không có từ"}</span>
               <strong
                 style={
-                  word.length > 26
-                    ? { fontSize: word.length > 50 ? 18 : 23 }
+                  word.length > 26 || role
+                    ? {
+                        fontSize:
+                          word.length > 50 ? 18 : word.length > 26 ? 23 : 30,
+                      }
                     : undefined
                 }
                 data-testid="secret-word"
               >
-                {word}
+                {word || "???"}
               </strong>
+              {role && <RoleBadge role={role} />}
+              {info && <em className="role-info">{info}</em>}
               <small>Thả tay để che từ</small>
             </>
           )}
