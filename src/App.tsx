@@ -1174,7 +1174,7 @@ function GameView({
             ? `Đồng đội imposter: ${me.knows.map(name).join(", ")}.`
             : "Bạn là imposter duy nhất."
           : myRole === "mrwhite"
-            ? "Nghe người khác rồi bịa theo. Sống tới khi còn 2 người là thắng."
+            ? "Nghe người khác rồi bịa theo. Sống qua 3 vòng bầu là thắng."
             : myRole === "jester"
               ? "Hãy khiến cả bàn bầu loại bạn."
               : undefined;

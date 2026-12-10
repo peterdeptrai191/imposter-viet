@@ -141,6 +141,40 @@ describe("Vai đặc biệt", () => {
     g = voteOut(g, find(g, "imposter").id);
     expect(g.stage).toBe("eliminated");
   });
+  it("Mr. White còn sống sau vòng bầu thứ 3 thì thắng", () => {
+    let g = start({ mrwhite: 1 }, 2);
+    const civs = g.players.filter((p) => roleOf(p) === "civilian");
+    g = voteOut(g, civs[0].id);
+    expect(g.stage).toBe("eliminated");
+    g = step(g, "continue");
+    g = voteOut(g, civs[1].id);
+    expect(g.stage).toBe("eliminated");
+    g = step(g, "continue");
+    expect(g.round).toBe(3);
+    g = voteOut(g, civs[2].id);
+    expect(g.winner).toBe("mrwhite");
+  });
+  it("phe imposter thắng ở vòng 3 thì ưu tiên imposter", () => {
+    let g = createGame(
+      names.slice(0, 7),
+      {
+        ...defaults,
+        imposters: 2,
+        mode: "extended",
+        roles: roles({ mrwhite: 1 }),
+      },
+      pair,
+      {},
+    );
+    while (g.stage === "reveal") g = step(g, "seen");
+    const civs = g.players.filter((p) => roleOf(p) === "civilian");
+    for (let i = 0; i < 2; i++) {
+      g = voteOut(g, civs[i].id);
+      g = step(g, "continue");
+    }
+    g = voteOut(g, civs[2].id);
+    expect(g.winner).toBe("imposter");
+  });
   it("Mr. White sống sót tới khi còn 2 người thì thắng", () => {
     const ps = [
       {

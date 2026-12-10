@@ -45,7 +45,7 @@ npm run preview  # Xem bản production tại địa chỉ Vite in ra
 | Vai | Phe | Nhận gì | Thắng khi |
 | --- | --- | --- | --- |
 | Thủ lĩnh (tối đa 1) | Imposter | Từ B + tên các imposter khác | Thắng cùng phe imposter |
-| Mr. White (tối đa 2) | Một mình | Không có từ | Sống sót tới khi chỉ còn 2 người |
+| Mr. White (tối đa 2) | Một mình | Không có từ | Còn sống sau 3 vòng bầu (hoặc khi bàn chỉ còn 2 người) |
 | Chú Hề (tối đa 1) | Một mình | Từ A, biết mình là Chú Hề | Bị bầu loại là thắng ngay |
 | Thầy bói (tối đa 2) | Dân | Từ A + tên 1 người chắc chắn là dân | Thắng cùng phe dân |
 

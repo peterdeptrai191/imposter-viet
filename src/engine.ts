@@ -9,6 +9,8 @@ import {
   norm,
 } from "./types";
 export const maxImposters = (n: number) => Math.max(1, Math.floor((n - 1) / 2));
+/** Mr. White thắng nếu còn sống sau vòng bầu thứ này. */
+export const MRWHITE_ROUNDS = 3;
 export const noRoles: RoleCounts = {
   leader: 0,
   mrwhite: 0,
@@ -320,6 +322,15 @@ export function transition(current: Game, a: Action): Game {
       }
       const win = winner(g.players);
       if (win) end(g, win, reasonFor(g, win));
+      else if (
+        g.round >= MRWHITE_ROUNDS &&
+        g.players.some((o) => o.alive && roleOf(o) === "mrwhite")
+      )
+        end(
+          g,
+          "mrwhite",
+          `Mr. White đã sống sót qua ${MRWHITE_ROUNDS} vòng bầu.`,
+        );
       else g.stage = "eliminated";
       break;
     }

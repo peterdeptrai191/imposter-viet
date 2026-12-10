@@ -67,7 +67,7 @@ export const ROLE_INFO: Record<Role, RoleInfo> = {
     short: "Không có từ, phải bịa theo người khác.",
     power:
       "Không nhận được từ nào. Nghe người khác mô tả để đoán và giả vờ như mình biết.",
-    win: "Thắng một mình nếu sống sót đến khi chỉ còn 2 người. Bị loại là thua.",
+    win: "Thắng một mình nếu còn sống sau 3 vòng bầu (hoặc khi bàn chỉ còn 2 người). Bị loại là thua.",
   },
   jester: {
     name: "Chú Hề",
