@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { ArrowUp, Check, Pause, Play, Timer as TimerIcon } from "lucide-react";
+import { ArrowUp, Check } from "lucide-react";
+import { CardReveal, Pause, Play, Timer as TimerIcon } from "./icons";
 import { timeLeft } from "./engine";
 import type { Timer } from "./types";
 import { RoleBadge, type DisplayRole } from "./roles";
@@ -131,7 +132,7 @@ export function RevealCard({
         >
           <div className="mini-brand">BELLA / IMPOSTER</div>
           <div className="fingerprint">
-            <ArrowUp size={38} />
+            <CardReveal size={40} />
           </div>
           <strong>{seen ? "Vuốt lên để xem lại" : "Vuốt lên để xem từ"}</strong>
           <small>Kéo lên và giữ · Thả tay để che</small>

@@ -1,13 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
-  Play,
-  ArrowLeft,
   ArrowRight,
-  BookOpen,
-  Users,
-  Settings as SettingsIcon,
-  History,
-  Home,
   Plus,
   Trash2,
   Copy,
@@ -16,16 +9,26 @@ import {
   Upload,
   Check,
   X,
-  Eye,
   ChevronRight,
+  Smartphone,
+  EyeOff,
+} from "lucide-react";
+import {
+  Play,
+  ArrowLeft,
+  BookOpen,
+  Users,
+  SettingsIcon,
+  History,
+  Home,
+  Eye,
   Shield,
   Shuffle,
-  Smartphone,
   WifiOff,
-  EyeOff,
   Flag,
   CircleHelp,
-} from "lucide-react";
+  RoleHidden,
+} from "./icons";
 import { useRegisterSW } from "virtual:pwa-register/react";
 import { builtin, topics, difficultyLabel } from "./data";
 import {
@@ -306,7 +309,7 @@ function App() {
           <section className="launch-grid">
             <button className="play-card" onClick={newGame}>
               <span className="play-icon">
-                <Play fill="currentColor" size={28} />
+                <Play size={30} />
               </span>
               <span>
                 <strong>CHƠI NGAY</strong>
@@ -1497,9 +1500,9 @@ function GameView({
             />
             <div className="phase-art">
               {g.settings.hideRoles ? (
-                <CircleHelp size={60} />
+                <RoleHidden size={64} />
               ) : (
-                <RoleIcon role={roleOf(eliminated!)} size={52} />
+                <RoleIcon role={roleOf(eliminated!)} size={72} />
               )}
             </div>
             <p className="muted">Người bị loại dừng mô tả và bỏ phiếu.</p>

@@ -13,6 +13,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import type { Role, RoleCounts, Settings } from "./types";
+import { RoleArt } from "./roleArt";
 import {
   activeRoles,
   maxImposters,
@@ -134,15 +135,10 @@ export function RoleIcon({
   role: DisplayRole;
   size?: number;
 }) {
-  const { icon: Icon, color, name } = ROLE_INFO[role];
+  const { name } = ROLE_INFO[role];
   return (
-    <span
-      className="role-icon"
-      style={{ background: color, width: size + 14, height: size + 14 }}
-      aria-label={name}
-      title={name}
-    >
-      <Icon size={size} />
+    <span className="role-char" role="img" aria-label={name} title={name}>
+      <RoleArt role={role} size={size + 16} />
     </span>
   );
 }

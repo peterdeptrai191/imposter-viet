@@ -1391,3 +1391,28 @@ button:disabled {
 .peek-modal .reveal-wrap .swipe-note {
   color: var(--cream);
 }
+
+/* ===== Bộ asset mascot: nhân vật vai và icon UI ===== */
+.role-char {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  line-height: 0;
+}
+.role-art {
+  display: block;
+  overflow: visible;
+}
+.role-art .ch {
+  stroke: #1b2340;
+  stroke-width: 3.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.bella-icon {
+  flex: none;
+}
+.role-badge .role-char {
+  margin: -6px 0 -6px -4px;
+}
