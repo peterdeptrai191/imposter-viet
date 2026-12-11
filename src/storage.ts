@@ -1,7 +1,15 @@
 import { defaults, norm, type Store, type Pair, type Game } from "./types";
 import { roleMax } from "./engine";
 export const KEY = "imposter-viet-v1";
-const ROLES = ["civilian", "imposter", "mrwhite", "jester", "seer", "leader"];
+const ROLES = [
+  "civilian",
+  "imposter",
+  "mrwhite",
+  "jester",
+  "seer",
+  "seerDark",
+  "leader",
+];
 export const fresh = (): Store => ({
   version: 1,
   names: Array.from({ length: 8 }, () => ""),
@@ -70,7 +78,8 @@ export function validGame(x: unknown): x is Game {
           typeof p.alive === "boolean" &&
           (p.role === undefined ||
             (ROLES.includes(p.role) &&
-              p.imposter === (p.role === "imposter" || p.role === "leader"))) &&
+              p.imposter ===
+                ["imposter", "leader", "seerDark"].includes(p.role))) &&
           (p.knows === undefined ||
             (Array.isArray(p.knows) &&
               p.knows.every((k) => typeof k === "string"))),

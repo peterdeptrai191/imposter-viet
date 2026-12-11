@@ -4,7 +4,9 @@ import {
   Ghost,
   Laugh,
   Minus,
+  Moon,
   Plus,
+  Sun,
   User,
   VenetianMask,
   X,
@@ -14,6 +16,7 @@ import type { Role, RoleCounts, Settings } from "./types";
 import {
   activeRoles,
   maxImposters,
+  noRoles,
   plainCivilians,
   roleMax,
   validateRoles,
@@ -29,7 +32,13 @@ export type RoleInfo = {
   win: string;
 };
 
-export const ROLE_INFO: Record<Role, RoleInfo> = {
+/** "prophet" là nhãn chung hiện trên thẻ cho cả 2 loại tiên tri, để người chơi không biết mình thuộc phe nào. */
+export type DisplayRole = Role | "prophet";
+/** Vai hiển thị trên thẻ xem từ của chính người chơi. */
+export const cardRole = (r: Role): DisplayRole =>
+  r === "seer" || r === "seerDark" ? "prophet" : r;
+
+export const ROLE_INFO: Record<DisplayRole, RoleInfo> = {
   civilian: {
     name: "Dân thường",
     icon: User,
@@ -80,14 +89,33 @@ export const ROLE_INFO: Record<Role, RoleInfo> = {
     win: "Thắng một mình ngay khi bị bầu loại. Ván kết thúc, tất cả người khác thua.",
   },
   seer: {
-    name: "Thầy bói",
+    name: "Tiên tri Ánh Sáng",
+    icon: Sun,
+    color: "#ffe9a8",
+    team: "Phe dân",
+    short: "Phe dân, biết 1 đồng đội.",
+    power:
+      'Nhận từ của dân. Lúc xem từ, thẻ chỉ ghi "Tiên tri" và tên 1 người là đồng đội (1 dân thường). Người này không biết mình là Tiên tri Ánh Sáng hay Bóng Tối.',
+    win: "Thắng cùng phe dân.",
+  },
+  seerDark: {
+    name: "Tiên tri Bóng Tối",
+    icon: Moon,
+    color: "#a99cff",
+    team: "Phe imposter",
+    short: "Phe imposter, biết 1 đồng đội.",
+    power:
+      'Nhận từ của imposter. Lúc xem từ, thẻ chỉ ghi "Tiên tri" và tên 1 người là đồng đội (1 imposter khác). Người này không biết mình là Tiên tri Ánh Sáng hay Bóng Tối.',
+    win: "Thắng cùng phe imposter.",
+  },
+  prophet: {
+    name: "Tiên tri",
     icon: Eye,
     color: "#c9a7ff",
-    team: "Phe dân",
-    short: "Biết 1 người chắc chắn là dân.",
-    power:
-      "Nhận từ của dân. Lúc xem từ được biết tên 1 người chắc chắn là dân thường.",
-    win: "Thắng cùng phe dân.",
+    team: "Chưa rõ phe",
+    short: "Biết 1 đồng đội.",
+    power: "Biết tên 1 người cùng phe nhưng không biết mình thuộc phe nào.",
+    win: "Thắng cùng phe của mình.",
   },
 };
 
@@ -96,9 +124,16 @@ export const SPECIAL: (keyof RoleCounts)[] = [
   "mrwhite",
   "jester",
   "seer",
+  "seerDark",
 ];
 
-export function RoleIcon({ role, size = 18 }: { role: Role; size?: number }) {
+export function RoleIcon({
+  role,
+  size = 18,
+}: {
+  role: DisplayRole;
+  size?: number;
+}) {
   const { icon: Icon, color, name } = ROLE_INFO[role];
   return (
     <span
@@ -112,7 +147,7 @@ export function RoleIcon({ role, size = 18 }: { role: Role; size?: number }) {
   );
 }
 
-export function RoleBadge({ role }: { role: Role }) {
+export function RoleBadge({ role }: { role: DisplayRole }) {
   return (
     <span className="role-badge">
       <RoleIcon role={role} size={14} /> {ROLE_INFO[role].name}
@@ -209,13 +244,7 @@ export function ModeSetup({
   };
   const stepImposters = (d: number) => {
     const v = s.imposters + d;
-    if (
-      v >= 1 &&
-      valid(
-        v,
-        extended ? r : { ...r, leader: 0, mrwhite: 0, jester: 0, seer: 0 },
-      )
-    )
+    if (v >= 1 && valid(v, extended ? r : { ...noRoles }))
       onChange({ ...s, imposters: v });
   };
   const stepRole = (k: keyof RoleCounts, d: number) => {
@@ -259,7 +288,7 @@ export function ModeSetup({
       </div>
     </div>
   );
-  const zero = { leader: 0, mrwhite: 0, jester: 0, seer: 0 };
+  const zero = { ...noRoles };
   const impRoles = extended ? r : zero;
   return (
     <>
@@ -316,6 +345,12 @@ export function ModeSetup({
         Số dân thường tự tính theo số người. Tổng imposter, Thủ lĩnh và Mr.
         White tối đa {maxImposters(count)} với {count} người.
       </p>
+      {extended && active.seer > 0 !== active.seerDark > 0 && (
+        <p className="callout">
+          Ván chỉ có một loại tiên tri nên người nhận vai sẽ đoán ra phe của
+          mình. Nên bật cả Tiên tri Ánh Sáng lẫn Tiên tri Bóng Tối.
+        </p>
+      )}
       {err && <p className="callout">{err}</p>}
     </>
   );

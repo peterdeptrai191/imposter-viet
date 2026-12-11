@@ -29,6 +29,7 @@ const roles = (r: Partial<RoleCounts>): RoleCounts => ({
   mrwhite: 0,
   jester: 0,
   seer: 0,
+  seerDark: 0,
   ...r,
 });
 function start(r: Partial<RoleCounts>, imposters = 1, lastGuess = true) {
@@ -85,6 +86,49 @@ describe("Vai đặc biệt", () => {
         expect(ps.find((p) => p.id === s.knows![0])!.role).toBe("civilian"),
       );
     }
+  });
+  it("Tiên tri Bóng Tối thuộc phe imposter, biết 1 imposter khác; Tiên tri Ánh Sáng biết 1 dân thường", () => {
+    for (let k = 0; k < 200; k++) {
+      const ps = assignRoles(
+        names,
+        1,
+        {},
+        true,
+        Math.random,
+        roles({ leader: 1, seer: 1, seerDark: 1 }),
+      );
+      const dark = ps.find((p) => p.role === "seerDark")!;
+      const light = ps.find((p) => p.role === "seer")!;
+      expect(dark.imposter).toBe(true);
+      expect(light.imposter).toBe(false);
+      expect(ps.filter((p) => p.imposter)).toHaveLength(3);
+      const mate = ps.find((p) => p.id === dark.knows![0])!;
+      expect(mate.imposter && mate.id !== dark.id).toBe(true);
+      expect(ps.find((p) => p.id === light.knows![0])!.role).toBe("civilian");
+      expect(dark.knows).toHaveLength(1);
+      expect(light.knows).toHaveLength(1);
+    }
+  });
+  it("Tiên tri Bóng Tối nhận từ của imposter, Ánh Sáng nhận từ của dân", () => {
+    const g = start({ seer: 1, seerDark: 1 });
+    expect(secret(g, find(g, "seerDark").id)).toBe(
+      secret(g, find(g, "imposter").id),
+    );
+    expect(secret(g, find(g, "seer").id)).toBe(
+      secret(g, find(g, "civilian").id),
+    );
+  });
+  it("Tiên tri Bóng Tối tính vào giới hạn kẻ địch", () => {
+    expect(validateRoles(5, 2, roles({ seerDark: 1 }))).not.toBe("");
+    expect(validateRoles(7, 2, roles({ seerDark: 1 }))).toBe("");
+  });
+  it("loại hết imposter thường nhưng Tiên tri Bóng Tối còn sống thì chưa kết thúc", () => {
+    let g = start({ seerDark: 1 });
+    g = voteOut(g, find(g, "imposter").id);
+    expect(g.stage).toBe("eliminated");
+    g = step(g, "continue");
+    g = voteOut(g, find(g, "seerDark").id);
+    expect(g.winner).toBe("civilian");
   });
   it("chặn cấu hình vượt giới hạn", () => {
     expect(validateRoles(9, 4, roles({ mrwhite: 1 }))).not.toBe("");

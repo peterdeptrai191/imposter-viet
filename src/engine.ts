@@ -16,12 +16,14 @@ export const noRoles: RoleCounts = {
   mrwhite: 0,
   jester: 0,
   seer: 0,
+  seerDark: 0,
 };
 export const roleMax: RoleCounts = {
   leader: 1,
   mrwhite: 2,
   jester: 1,
   seer: 2,
+  seerDark: 2,
 };
 /** Vai đặc biệt đang dùng: chế độ Truyền thống luôn không có vai đặc biệt. */
 export const activeRoles = (s: Pick<Settings, "mode" | "roles">): RoleCounts =>
@@ -30,7 +32,10 @@ export const roleOf = (p: { role?: Role; imposter: boolean }): Role =>
   p.role ?? (p.imposter ? "imposter" : "civilian");
 /** Số dân thường không có vai đặc biệt. */
 export const plainCivilians = (n: number, imposters: number, r: RoleCounts) =>
-  n - imposters - r.leader - r.mrwhite - r.jester - r.seer;
+  n - imposters - r.leader - r.mrwhite - r.jester - r.seer - r.seerDark;
+/** Vai thuộc phe imposter (nhận từ B). */
+export const isImposterRole = (r: Role) =>
+  r === "imposter" || r === "leader" || r === "seerDark";
 /** Trả về chuỗi lỗi nếu cấu hình vai không hợp lệ với n người. */
 export function validateRoles(n: number, imposters: number, r: RoleCounts) {
   if (!Number.isInteger(imposters) || imposters < 1)
@@ -38,9 +43,9 @@ export function validateRoles(n: number, imposters: number, r: RoleCounts) {
   for (const k of Object.keys(roleMax) as (keyof RoleCounts)[])
     if (!Number.isInteger(r[k]) || r[k] < 0 || r[k] > roleMax[k])
       return "Số lượng vai đặc biệt không hợp lệ.";
-  const enemies = imposters + r.leader + r.mrwhite;
+  const enemies = imposters + r.leader + r.seerDark + r.mrwhite;
   if (enemies > maxImposters(n))
-    return `Với ${n} người, tổng imposter, Thủ lĩnh và Mr. White tối đa là ${maxImposters(n)}.`;
+    return `Với ${n} người, tổng imposter, Thủ lĩnh, Tiên tri Bóng Tối và Mr. White tối đa là ${maxImposters(n)}.`;
   if (plainCivilians(n, imposters, r) < 1)
     return "Cần ít nhất 1 dân thường không có vai đặc biệt.";
   return "";
@@ -86,7 +91,7 @@ export function assignRoles(
   if (validateNames(names)) throw Error("Cấu hình người chơi không hợp lệ.");
   const err = validateRoles(names.length, count, extra);
   if (err) throw Error(err);
-  const faction = count + extra.leader;
+  const faction = count + extra.leader + extra.seerDark;
   const bag = names.map((name, i) => ({
     i,
     weight: reduce ? 1 / (1 + (history[norm(name)] || 0) * 2) : 1,
@@ -106,13 +111,14 @@ export function assignRoles(
     pool.splice(Math.floor(random() * pool.length), 1)[0];
   const imp = [...chosen];
   for (let k = 0; k < extra.leader; k++) roles[pick(imp)] = "leader";
+  for (let k = 0; k < extra.seerDark; k++) roles[pick(imp)] = "seerDark";
   const rest = names.map((_, i) => i).filter((i) => !chosen.has(i));
   for (const role of ["mrwhite", "jester", "seer"] as const)
     for (let k = 0; k < extra[role]; k++) roles[pick(rest)] = role;
   const players = names.map((name, i) => ({
     id: `p${i}`,
     name: name.trim().replace(/\s+/g, " "),
-    imposter: roles[i] === "imposter" || roles[i] === "leader",
+    imposter: isImposterRole(roles[i]),
     alive: true,
     role: roles[i],
   })) as Game["players"];
@@ -120,6 +126,10 @@ export function assignRoles(
   players.forEach((p) => {
     if (p.role === "seer")
       p.knows = [civilians[Math.floor(random() * civilians.length)].id];
+    if (p.role === "seerDark") {
+      const mates = players.filter((o) => o.imposter && o.id !== p.id);
+      p.knows = [mates[Math.floor(random() * mates.length)].id];
+    }
     if (p.role === "leader")
       p.knows = players
         .filter((o) => o.imposter && o.id !== p.id)

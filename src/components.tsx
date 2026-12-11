@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowUp, Check, Pause, Play, Timer as TimerIcon } from "lucide-react";
 import { timeLeft } from "./engine";
-import type { Role, Timer } from "./types";
-import { RoleBadge } from "./roles";
+import type { Timer } from "./types";
+import { RoleBadge, type DisplayRole } from "./roles";
 export function RevealCard({
   name,
   word,
@@ -15,7 +15,7 @@ export function RevealCard({
   word: string;
   onContinue: () => void;
   last: boolean;
-  role?: Role;
+  role?: DisplayRole;
   info?: string;
 }) {
   const [lift, setLift] = useState(0),

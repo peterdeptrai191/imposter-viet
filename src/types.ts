@@ -1,11 +1,18 @@
 export type Difficulty = "easy" | "medium" | "hard";
 export type Role =
-  "civilian" | "imposter" | "mrwhite" | "jester" | "seer" | "leader";
+  | "civilian"
+  | "imposter"
+  | "mrwhite"
+  | "jester"
+  | "seer" // Tiên tri Ánh Sáng (phe dân)
+  | "seerDark" // Tiên tri Bóng Tối (phe imposter)
+  | "leader";
 export type RoleCounts = {
   leader: number;
   mrwhite: number;
   jester: number;
   seer: number;
+  seerDark: number;
 };
 export type Winner = "civilian" | "imposter" | "mrwhite" | "jester";
 export type Pair = {
@@ -112,7 +119,7 @@ export const defaults: Settings = {
   reduceRepeat: true,
   sound: true,
   mode: "classic",
-  roles: { leader: 0, mrwhite: 0, jester: 0, seer: 0 },
+  roles: { leader: 0, mrwhite: 0, jester: 0, seer: 0, seerDark: 0 },
 };
 export const norm = (s: string) =>
   s.normalize("NFC").trim().replace(/\s+/g, " ").toLocaleLowerCase("vi");

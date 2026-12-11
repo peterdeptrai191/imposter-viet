@@ -47,9 +47,10 @@ npm run preview  # Xem bản production tại địa chỉ Vite in ra
 | Thủ lĩnh (tối đa 1) | Imposter | Từ B + tên các imposter khác | Thắng cùng phe imposter |
 | Mr. White (tối đa 2) | Một mình | Không có từ | Còn sống sau 3 vòng bầu (hoặc khi bàn chỉ còn 2 người) |
 | Chú Hề (tối đa 1) | Một mình | Từ A, biết mình là Chú Hề | Bị bầu loại là thắng ngay |
-| Thầy bói (tối đa 2) | Dân | Từ A + tên 1 người chắc chắn là dân | Thắng cùng phe dân |
+| Tiên tri Ánh Sáng (tối đa 2) | Dân | Từ A + tên 1 đồng đội (1 dân thường) | Thắng cùng phe dân |
+| Tiên tri Bóng Tối (tối đa 2) | Imposter | Từ B + tên 1 đồng đội (1 imposter khác) | Thắng cùng phe imposter |
 
-Tổng imposter + Thủ lĩnh + Mr. White không vượt floor((n−1)/2), luôn còn ít nhất 1 dân thường. Người có vai đặc biệt được báo vai trên thẻ; dân thường và imposter thường thì không. Nút **?** ở màn xem từ giải thích các vai có trong ván. Dân thắng khi hết cả imposter lẫn Mr. White.
+Thẻ của cả hai loại tiên tri chỉ ghi chung là "Tiên tri", nên người nhận vai không biết mình thuộc phe nào; tên thật chỉ lộ khi bị loại và ở màn kết quả. Tổng imposter + Thủ lĩnh + Tiên tri Bóng Tối + Mr. White không vượt floor((n−1)/2), luôn còn ít nhất 1 dân thường. Người có vai đặc biệt được báo vai trên thẻ; dân thường và imposter thường thì không. Nút **?** ở màn xem từ giải thích các vai có trong ván. Dân thắng khi hết cả imposter lẫn Mr. White.
 
 Một hoặc nhiều imposter cùng nhận từ B; dân thường nhận từ A. A/B đổi ngẫu nhiên từng ván. Không ai được báo vai hoặc đồng đội khi nhận từ. Giảm lặp vai là trọng số ngẫu nhiên, không bảo đảm miễn vai. Tránh lặp cặp trong tập lọc đến khi hết.
 

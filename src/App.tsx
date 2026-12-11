@@ -52,11 +52,13 @@ import { Countdown, RevealCard } from "./components";
 import {
   ModeSetup,
   ROLE_INFO,
+  cardRole,
   RoleHelp,
   RoleIcon,
   rolesInSettings,
 } from "./roles";
 import { activeRoles, roleOf, validateRoles } from "./engine";
+import type { Role } from "./types";
 const winnerName = {
   civilian: "Dân thường",
   imposter: "Imposter",
@@ -629,7 +631,9 @@ function App() {
               vai lúc xem từ; dân thường và imposter thường thì không.
             </p>
             <ul>
-              {(["leader", "mrwhite", "jester", "seer"] as const).map((r) => (
+              {(
+                ["leader", "mrwhite", "jester", "seer", "seerDark"] as const
+              ).map((r) => (
                 <li key={r}>
                   <strong>{ROLE_INFO[r].name}:</strong> {ROLE_INFO[r].power}{" "}
                   {ROLE_INFO[r].win}
@@ -1167,8 +1171,8 @@ function GameView({
       myRole = roleOf(me),
       special = !["civilian", "imposter"].includes(myRole);
     const info =
-      myRole === "seer"
-        ? `${name(me.knows?.[0] || "")} chắc chắn là dân thường.`
+      myRole === "seer" || myRole === "seerDark"
+        ? `${name(me.knows?.[0] || "")} là đồng đội của bạn.`
         : myRole === "leader"
           ? me.knows?.length
             ? `Đồng đội imposter: ${me.knows.map(name).join(", ")}.`
@@ -1200,7 +1204,7 @@ function GameView({
           key={g.cursor}
           name={g.players[g.cursor].name}
           word={secret(g, me.id)}
-          role={special ? myRole : undefined}
+          role={special ? cardRole(myRole) : undefined}
           info={info}
           onContinue={() => act({ type: "seen" })}
           last={g.cursor === g.players.length - 1}
@@ -1505,14 +1509,14 @@ function GameView({
   );
 }
 function gameRoles(g: Game) {
-  const count: Partial<Record<keyof typeof ROLE_INFO, number>> = {};
+  const count: Partial<Record<Role, number>> = {};
   g.players.forEach((p) => {
     const r = roleOf(p);
     count[r] = (count[r] || 0) + 1;
   });
-  return (Object.keys(ROLE_INFO) as (keyof typeof ROLE_INFO)[])
-    .filter((r) => count[r])
-    .map((r) => [r, count[r]!] as [keyof typeof ROLE_INFO, number]);
+  return (Object.keys(ROLE_INFO) as Role[])
+    .filter((r) => r !== ("prophet" as string) && count[r])
+    .map((r) => [r, count[r]!] as [Role, number]);
 }
 function VoteCounts({
   g,
