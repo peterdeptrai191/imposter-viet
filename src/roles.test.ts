@@ -259,3 +259,20 @@ describe("Vai đặc biệt", () => {
     expect(back.game?.players.some((p) => p.role === "leader")).toBe(true);
   });
 });
+describe("Giấu vai khi bị loại", () => {
+  it("mặc định tắt, bản lưu cũ chưa có tùy chọn vẫn mở được", () => {
+    expect(defaults.hideRoles).toBe(false);
+    const s = fresh();
+    const old = { ...s.settings } as Partial<typeof s.settings>;
+    delete old.hideRoles;
+    localStorage.setItem(
+      "imposter-viet-v1",
+      JSON.stringify({ ...s, settings: old }),
+    );
+    expect(loadStore().settings.hideRoles).toBe(false);
+  });
+  it("tùy chọn được chép vào ván lúc bắt đầu", () => {
+    const g = createGame(names, { ...defaults, hideRoles: true }, pair, {});
+    expect(g.settings.hideRoles).toBe(true);
+  });
+});

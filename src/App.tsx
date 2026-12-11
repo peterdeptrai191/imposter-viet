@@ -1124,6 +1124,12 @@ function Setup({
           </div>
         )}
         <Toggle
+          title="Giấu vai khi bị loại"
+          desc="Không công bố vai và phe của người bị loại. Tất cả chỉ lật ra ở màn kết quả cuối ván."
+          value={s.hideRoles}
+          onChange={(v) => set("hideRoles", v)}
+        />
+        <Toggle
           title="Giảm lặp vai imposter"
           desc="Giảm xác suất nhận vai liên tiếp, không bảo đảm miễn vai."
           value={s.reduceRepeat}
@@ -1483,10 +1489,18 @@ function GameView({
             <Heading
               tag="MỘT NGƯỜI RỜI CUỘC CHƠI"
               title={eliminated!.name}
-              desc={`Là ${ROLE_INFO[roleOf(eliminated!)].name}. Chưa tiết lộ từ bí mật.`}
+              desc={
+                g.settings.hideRoles
+                  ? "Vai và phe của người này được giữ bí mật đến hết ván."
+                  : `Là ${ROLE_INFO[roleOf(eliminated!)].name}. Chưa tiết lộ từ bí mật.`
+              }
             />
             <div className="phase-art">
-              <RoleIcon role={roleOf(eliminated!)} size={52} />
+              {g.settings.hideRoles ? (
+                <CircleHelp size={60} />
+              ) : (
+                <RoleIcon role={roleOf(eliminated!)} size={52} />
+              )}
             </div>
             <p className="muted">Người bị loại dừng mô tả và bỏ phiếu.</p>
             <button

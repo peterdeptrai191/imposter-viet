@@ -36,6 +36,8 @@ export type Settings = {
   lastGuess: boolean;
   reduceRepeat: boolean;
   sound: boolean;
+  /** Không công bố vai và phe của người bị loại cho tới hết ván. */
+  hideRoles: boolean;
   mode: "classic" | "extended";
   roles: RoleCounts;
 };
@@ -118,6 +120,7 @@ export const defaults: Settings = {
   lastGuess: false,
   reduceRepeat: true,
   sound: true,
+  hideRoles: false,
   mode: "classic",
   roles: { leader: 0, mrwhite: 0, jester: 0, seer: 0, seerDark: 0 },
 };

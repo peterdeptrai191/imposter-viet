@@ -240,6 +240,7 @@ export function loadStore(): Store {
       "lastGuess",
       "reduceRepeat",
       "sound",
+      "hideRoles",
     ] as const) {
       if (typeof settings[key] !== "boolean") settings[key] = defaults[key];
     }
