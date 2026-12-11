@@ -10,6 +10,7 @@ export function RevealCard({
   last,
   role,
   info,
+  doneLabel,
 }: {
   name: string;
   word: string;
@@ -17,6 +18,7 @@ export function RevealCard({
   last: boolean;
   role?: DisplayRole;
   info?: string;
+  doneLabel?: string;
 }) {
   const [lift, setLift] = useState(0),
     [seen, setSeen] = useState(false),
@@ -149,7 +151,7 @@ export function RevealCard({
               onContinue();
             }}
           >
-            {last ? "Bắt đầu chơi" : "Continue"} <span>→</span>
+            {doneLabel || (last ? "Bắt đầu chơi" : "Continue")} <span>→</span>
           </button>
         </>
       ) : (

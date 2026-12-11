@@ -1345,3 +1345,49 @@ button:disabled {
 .phase-art .role-icon {
   border-width: 3px;
 }
+
+/* ===== Xem lại từ trong ván ===== */
+.peek-row {
+  display: flex;
+  justify-content: flex-end;
+  margin: -4px 0 -30px;
+  position: relative;
+  z-index: 2;
+}
+.peek-btn {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid var(--navy);
+  background: var(--lime);
+  color: var(--navy);
+  box-shadow: 0 3px 0 var(--navy);
+  cursor: pointer;
+}
+.peek-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--navy);
+}
+.peek-modal {
+  max-height: 92vh;
+  overflow-y: auto;
+}
+.peek-modal .reveal-wrap {
+  margin-top: 4px;
+}
+.peek-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.peek-modal .reveal-wrap .eyebrow,
+.peek-modal .reveal-wrap > p,
+.peek-modal .reveal-wrap .muted,
+.peek-modal .reveal-wrap .seen,
+.peek-modal .reveal-wrap .swipe-note {
+  color: var(--cream);
+}

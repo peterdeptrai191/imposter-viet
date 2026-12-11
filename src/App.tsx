@@ -16,6 +16,7 @@ import {
   Upload,
   Check,
   X,
+  Eye,
   ChevronRight,
   Shield,
   Shuffle,
@@ -1152,7 +1153,8 @@ function GameView({
   const [open, setOpen] = useState(false),
     [target, setTarget] = useState(""),
     [answer, setAnswer] = useState(""),
-    [help, setHelp] = useState(false);
+    [help, setHelp] = useState(false),
+    [peek, setPeek] = useState<null | "pick" | string>(null);
   const guard = useRef(false);
   useEffect(() => {
     setOpen(false);
@@ -1166,9 +1168,9 @@ function GameView({
     guard.current = true;
     act({ type: "ballot", target });
   };
-  if (g.stage === "reveal") {
-    const me = g.players[g.cursor],
-      myRole = roleOf(me),
+  /** Nội dung thẻ bí mật của một người: từ, vai hiển thị và thông tin riêng. */
+  const card = (me: Game["players"][number]) => {
+    const myRole = roleOf(me),
       special = !["civilian", "imposter"].includes(myRole);
     const info =
       myRole === "seer" || myRole === "seerDark"
@@ -1182,6 +1184,14 @@ function GameView({
             : myRole === "jester"
               ? "Hãy khiến cả bàn bầu loại bạn."
               : undefined;
+    return {
+      word: secret(g, me.id),
+      role: special ? cardRole(myRole) : undefined,
+      info,
+    };
+  };
+  if (g.stage === "reveal") {
+    const me = g.players[g.cursor];
     return (
       <>
         <div className="progress-label">
@@ -1203,9 +1213,7 @@ function GameView({
         <RevealCard
           key={g.cursor}
           name={g.players[g.cursor].name}
-          word={secret(g, me.id)}
-          role={special ? cardRole(myRole) : undefined}
-          info={info}
+          {...card(me)}
           onContinue={() => act({ type: "seen" })}
           last={g.cursor === g.players.length - 1}
         />
@@ -1246,8 +1254,76 @@ function GameView({
         </div>
       </div>
     );
+  const peekPlayer = g.players.find((p) => p.id === peek);
+  const peekUI = (
+    <>
+      <div className="peek-row">
+        <button
+          className="peek-btn"
+          aria-label="Xem lại từ của mình"
+          title="Xem lại từ của mình"
+          onClick={() => setPeek("pick")}
+        >
+          <Eye size={18} />
+        </button>
+      </div>
+      {peek && (
+        <div className="modal-backdrop" onClick={() => setPeek(null)}>
+          <div
+            className="modal peek-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Xem lại từ"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="role-help-head">
+              <h2>{peekPlayer ? "Xem lại từ" : "Bạn là ai?"}</h2>
+              <button
+                className="icon-btn"
+                aria-label="Đóng"
+                onClick={() => setPeek(null)}
+              >
+                <X size={20} />
+              </button>
+            </div>
+            {peekPlayer ? (
+              <RevealCard
+                key={peekPlayer.id}
+                name={peekPlayer.name}
+                {...card(peekPlayer)}
+                doneLabel="Xong, che lại"
+                onContinue={() => setPeek(null)}
+                last={false}
+              />
+            ) : (
+              <>
+                <p className="tiny">
+                  Chọn đúng tên mình, đảm bảo chỉ mình bạn nhìn màn hình.
+                </p>
+                <div className="peek-names">
+                  {g.players
+                    .filter((p) => p.alive)
+                    .map((p) => (
+                      <button
+                        key={p.id}
+                        className="chip"
+                        onClick={() => setPeek(p.id)}
+                      >
+                        {p.name}
+                      </button>
+                    ))}
+                </div>
+              </>
+            )}
+          </div>
+        </div>
+      )}
+    </>
+  );
   return (
     <div className="narrow center">
+      {["describe", "discuss", "vote", "eliminated"].includes(g.stage) &&
+        peekUI}
       <>
         {g.stage === "describe" && (
           <>
